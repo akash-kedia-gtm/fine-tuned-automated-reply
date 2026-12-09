@@ -39,19 +39,3 @@ Hi Nora, your three demo slots are confirmed.
 | 5 · Python `json` + `hashlib` | Python applies the approved edit, validates the record, and checks that replaying the edit produces the same file hash. |
 
 **Reviewed reply** · “Hi Sloan, what day works for your demo?”
-
-<details>
-<summary><strong>Run it locally</strong></summary>
-
-Fill in the private rules file. Run a dry-run before applying changes to a separate copy.
-
-```sh
-python3 clean_dataset.py dry-run /path/to/pairs.jsonl --out review
-python3 clean_dataset.py apply /path/to/pairs.jsonl --out review
-python3 clean_dataset.py verify review/cleaned_candidate.jsonl --out review
-python3 apply_review.py --folder review
-```
-
-Read `review/clean_sample.md` for examples. Save your decisions in `review/review_decisions.csv` and rerun the last command. The review script uses pandas to read the sheet and Python to apply the exact approved edits.
-
-</details>
