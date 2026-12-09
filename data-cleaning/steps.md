@@ -18,7 +18,27 @@ flowchart LR
 | **4 · Review flags** | **Regex**, **pandas**, and a **human reviewer** | Regex finds numbers and dates to compare with the input. Python checks names and duplicates. pandas flags unusual lengths and builds the review CSV. A person checks the context and chooses `KEEP`, `EDIT`, or `EXCLUDE`. Blank means pending. |
 | **5 · Verify** | **Python** (`json`, `hashlib`) | Validate every output line and compare file hashes. Replaying the same decisions should reproduce the reviewed file. Sign off before training. |
 
-**Example.** Regex can flag “three bookings.” A reviewer keeps “Try three test bookings” as a suggestion and checks “Your three bookings are confirmed” against the customer’s email.
+## One email pair, step by step
+
+**Fictional recipient** · Nora  
+**Incoming email** · `<p>Could I try a demo?</p>`  
+**Original reply**
+
+```text
+Hi Nora, your three demo slots are confirmed.
+
+> Could I try a demo?
+```
+
+| Step | What happens to this pair |
+| --- | --- |
+| 1 · Python `json` | The record has the expected system prompt and message order. Both emails pass through as written. |
+| 2 · Beautiful Soup + regex (`re`) | Beautiful Soup turns the incoming email into `Could I try a demo?` Regex removes the quoted line from the reply because it matches the entire incoming email. |
+| 3 · Presidio + spaCy + Python | Presidio Analyzer uses local spaCy to look for names. The recipient field confirms `Nora`. Python assigns `Sloan`, and Presidio Anonymizer uses it in both the recipient field and `Hi Sloan`. |
+| 4 · Regex + pandas + reviewer | Regex flags `three`. pandas puts the flag and email excerpts in the review CSV. The customer only asked for a demo, so the reviewer marks `EDIT` and supplies a scheduling question. |
+| 5 · Python `json` + `hashlib` | Python applies the approved edit, validates the record, and checks that replaying the edit produces the same file hash. |
+
+**Reviewed reply** · “Hi Sloan, what day works for your demo?”
 
 <details>
 <summary><strong>Run it locally</strong></summary>
