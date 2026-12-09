@@ -1,29 +1,29 @@
 # Email cleaning in five steps
 
-Keep the seller’s voice, the exact system prompt, and the original file. Work on a separate copy.
+Start with a private JSONL file containing one incoming email and its actual reply per line. Copy the [rules template](cleaning_rules.example.json) to `cleaning_rules.json`. Set the exact system prompt, names to retain, and any confidential terms.
 
 ```mermaid
 flowchart LR
-    A[Prepare] --> B[Dry-run]
-    B --> C[Clean]
-    C --> D[Human review]
-    D --> E[Verify]
+    A["Validate<br/>Python json"] --> B["Clean text<br/>Beautiful Soup + regex"]
+    B --> C["Protect names<br/>Presidio + spaCy"]
+    C --> D["Review flags<br/>pandas + human"]
+    D --> E["Verify<br/>Python json"]
 ```
 
-| Step | What to do |
-| --- | --- |
-| **1 · Prepare** | Put one incoming email and its actual reply on each JSONL line. Copy the [rules template](cleaning_rules.example.json) to `cleaning_rules.json`. Set the original prompt, names to keep, and company-confidential terms. |
-| **2 · Dry-run** | Preview the changes. Check that each line has the expected system, user, and assistant messages. Set malformed records aside for review. |
-| **3 · Clean** | Strip simple HTML and approved boilerplate. Remove a quoted email only if it repeats the incoming message. Give each confirmed person one fictional name throughout the pair. Keep public product names and hold sensitive records privately. |
-| **4 · Review** | Read the flagged passage alongside its email context. Check unexpected names, numbers, dates, duplicates, and unusually long or short replies. Choose `KEEP`, `EDIT`, or `EXCLUDE`. Leave undecided rows blank. |
-| **5 · Verify** | Validate every output line and check that replaying the saved decisions produces the same file. Sign off the reviewed copy before training. |
+| Step | Tool | What it does |
+| --- | --- | --- |
+| **1 · Validate** | **Python** (`json`) | Read each pair. Check the exact system prompt, message order, required fields, and reply. Hold malformed rows. |
+| **2 · Clean text** | **Beautiful Soup** (`bs4`) and **regex** (Python `re`) | Beautiful Soup converts simple HTML to text. Regex finds approved wrappers, signature lines, and spelling fixes. Remove quoted text only when it duplicates the incoming email. Preserve the seller’s wording. |
+| **3 · Protect names and secrets** | **Microsoft Presidio** and local **spaCy** | Presidio Analyzer suggests names and sensitive data. Custom recognizers match company-declared terms. Python assigns one fictional name per confirmed person within a record, and Presidio Anonymizer applies it. Keep public product names. Hold sensitive records privately. |
+| **4 · Review flags** | **Regex**, **pandas**, and a **human reviewer** | Regex finds numbers and dates to compare with the input. Python checks names and duplicates. pandas flags unusual lengths and builds the review CSV. A person checks the context and chooses `KEEP`, `EDIT`, or `EXCLUDE`. Blank means pending. |
+| **5 · Verify** | **Python** (`json`, `hashlib`) | Validate every output line and compare file hashes. Replaying the same decisions should reproduce the reviewed file. Sign off before training. |
 
-**Example.** “Try one test booking” is a suggestion. “Three bookings are confirmed for Friday” needs support from the email or business facts.
+**Example.** Regex can flag “three bookings.” A reviewer keeps “Try three test bookings” as a suggestion and checks “Your three bookings are confirmed” against the customer’s email.
 
 <details>
 <summary><strong>Run it locally</strong></summary>
 
-From this folder, use Python with pandas. The design uses Beautiful Soup for HTML and local Presidio with a spaCy model for privacy checks. Fill in your private rules file before running these commands.
+Fill in the private rules file. Run a dry-run before applying changes to a separate copy.
 
 ```sh
 python3 clean_dataset.py dry-run /path/to/pairs.jsonl --out review
@@ -32,6 +32,6 @@ python3 clean_dataset.py verify review/cleaned_candidate.jsonl --out review
 python3 apply_review.py --folder review
 ```
 
-Open `review/clean_sample.md` for examples. Enter decisions in `review/review_decisions.csv`, save it, and rerun the last command to apply them.
+Read `review/clean_sample.md` for examples. Save your decisions in `review/review_decisions.csv` and rerun the last command. The review script uses pandas to read the sheet and Python to apply the exact approved edits.
 
 </details>
