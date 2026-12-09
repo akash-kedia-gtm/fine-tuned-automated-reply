@@ -1,0 +1,6 @@
+numpy==2.3.5
+pandas==2.2.3
+RapidFuzz==3.14.7
+semhash==0.6.0
+model2vec==0.11.0
+vicinity==0.4.6
