@@ -9,3 +9,5 @@ I’m preparing my email archive to fine-tune Qwen3.5-4B for automated replies. 
 [See how exact, fuzzy, and meaning matches are reviewed](data-deduplication/steps.md).
 
 [See the campaign split for training, validation, and testing](data-splitting/steps.md).
+
+[See the final checks, findings, and 38-email human review sample](final-check/README.md).

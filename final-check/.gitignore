@@ -1,0 +1,8 @@
+__pycache__/
+private/
+results/
+*.jsonl
+*-review.html
+!human-review.html
+*-review-decisions.json
+check-results.md

@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Review the 38 sampled emails</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f3;color:#20372e;font:16px/1.55 system-ui,sans-serif}main{max-width:820px;margin:36px auto;padding:0 18px 40px}h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.15}h2{font-size:1.05rem}summary{cursor:pointer;padding:12px 15px;font-weight:600}.body{padding:0 15px 14px}.email{white-space:pre-wrap}.choices{display:flex;gap:12px;flex-wrap:wrap;margin:14px 0}select,input,textarea,button{font:inherit}select,textarea,button{padding:5px 8px}label,select,textarea{display:block}textarea{width:100%}button{cursor:pointer;color:white;background:#225747;border:0;border-radius:4px}details{background:white;border:1px solid #d1ddd4;border-radius:7px;margin:9px 0}#status{color:#35594b}button:disabled{opacity:.45;cursor:default}
+</style></head><body><main>
+<h1>Review the 38 sampled emails</h1>
+<p>Choose one frozen file from your local split folder. The form opens its original sample: 30 training, 4 validation, or 4 test exchanges. Use the test sample only for data-quality review.</p>
+<label for="source">Split file</label><input type="file" id="source" accept=".jsonl">
+<p id="status" role="status">Choose train.jsonl, validation.jsonl, or test.jsonl.</p>
+<div id="records"></div><button id="export" type="button" disabled>Export decisions for this split</button>
+<p>Save your decisions before switching files or closing this page.</p></main>
+<script>
+const sample = {"train":{"rows":592,"lines":[13,41,42,70,91,114,121,147,160,165,191,195,196,208,260,275,304,310,344,347,386,468,501,502,513,520,531,559,577,589]},"validation":{"rows":74,"lines":[3,9,14,51]},"test":{"rows":74,"lines":[3,29,30,51]}};
+const picker = document.getElementById('source');
+const status = document.getElementById('status');
+const records = document.getElementById('records');
+const exportButton = document.getElementById('export');
+let active = null;
+let dirty = false;
+
+function node(tag, text){
+  const el = document.createElement(tag);
+  if(text !== undefined) el.textContent = text;
+  return el;
+}
+function paragraph(parent, heading, text){
+  parent.append(node('h2', heading));
+  const p = node('p', text); p.className='email'; parent.append(p);
+}
+function renderCard(line, messages){
+  if(!Array.isArray(messages) || messages.map(m=>m.role).join(',')!=='system,user,assistant') throw Error('Unexpected message roles.');
+  const user = JSON.parse(messages[1].content);
+  const email = user.incoming_email;
+  if(!email || typeof email.subject!=='string' || typeof email.body!=='string' ||
+     typeof user.conversation_summary!=='string' || !Array.isArray(user.business_facts) ||
+     typeof messages[2].content!=='string') throw Error('Unexpected email fields.');
+  const card=node('details');
+  card.dataset.line=line;
+  card.append(node('summary','Line '+line+' · '+email.subject));
+  const body=node('div'); body.className='body'; card.append(body);
+  body.append(node('p',[user.recipient.relationship,user.campaign_context.campaign,user.campaign_context.stage].join(' · ')));
+  paragraph(body,'Incoming email',email.body);
+  paragraph(body,'Conversation context',user.conversation_summary);
+  body.append(node('h2','Supplied facts'));
+  const facts=node('ul');for(const fact of user.business_facts) facts.append(node('li',fact));body.append(facts);
+  paragraph(body,'Reply to review',messages[2].content);
+  const choices=node('div');choices.className='choices';
+  for(const [key,label] of [['facts','Facts supported?'],['voice','Sounds like Akash?'],['send','Would you send it?']]){
+    const field=node('label',label);const select=node('select');select.dataset.key=key;
+    for(const value of ['','Yes','No','Unsure']) select.add(new Option(value||'Pending',value));
+    field.append(select);choices.append(field);
+  }
+  body.append(choices);
+  const label=node('label','Review note');const note=node('textarea');note.rows=2;note.dataset.key='note';label.append(note);body.append(label);
+  return card;
+}
+function updateProgress(){
+  if(!active) return;
+  const cards=Array.from(records.children);
+  const complete=cards.filter(card=>Array.from(card.querySelectorAll('select')).every(el=>el.value)).length;
+  status.textContent=active+' · '+complete+' of '+cards.length+' have all three decisions.';
+}
+records.addEventListener('input',()=>{dirty=true;updateProgress()});
+window.addEventListener('beforeunload',event=>{if(dirty){event.preventDefault();event.returnValue=''}});
+picker.addEventListener('change',async()=>{
+  const file=picker.files[0];picker.value='';if(!file) return;
+  if(dirty && !window.confirm('Discard unexported decisions for the current split?')) return;
+  const split=file.name.replace(/\.jsonl$/,'');
+  const index=Object.hasOwn(sample,split) ? sample[split] : null;
+  if(!index || file.name!==split+'.jsonl'){status.textContent='Choose a file with its original split filename.';return}
+  picker.disabled=true;
+  try{
+    const lines=(await file.text()).replace(/\r?\n$/,'').split(/\r?\n/);
+    if(lines.length!==index.rows) throw Error('The row count differs from the frozen split.');
+    const cards=index.lines.map(n=>renderCard(n,JSON.parse(lines[n-1]).messages));
+    records.replaceChildren(...cards);active=split;dirty=false;exportButton.disabled=false;updateProgress();
+  } catch(error){status.textContent='Could not open the file. Check the original filename, row count, and JSONL structure.';}
+  finally{picker.disabled=false}
+});
+exportButton.addEventListener('click',()=>{
+  if(!active) return;
+  const decisions=Array.from(records.children,card=>{
+    const row={line:Number(card.dataset.line)};
+    for(const el of card.querySelectorAll('[data-key]')) row[el.dataset.key]=el.value;
+    return row;
+  });
+  const data=new Blob([JSON.stringify({split:active,decisions},null,2)],{type:'application/json'});
+  const url=URL.createObjectURL(data);const link=node('a');link.href=url;
+  link.download=active+'-human-review-decisions.json';link.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);dirty=false;
+});
+</script></body></html>

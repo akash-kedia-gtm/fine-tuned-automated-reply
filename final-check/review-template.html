@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{TITLE}} email review</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#f6f7f4;color:#20352f;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:840px;margin:36px auto;padding:0 18px 48px}h1{font-size:2.3rem;letter-spacing:-.04em;line-height:1.1;margin-bottom:.6rem}h3{font-size:1rem;margin:1rem 0 .25rem}p{margin:.3rem 0 .8rem}.sub,small,#progress{color:#52675e}small{font-weight:400}.controls,.choices{display:flex;align-items:end;gap:12px;flex-wrap:wrap}.controls{margin:20px 0}select,textarea,button{font:inherit;display:block;border:1px solid #a7b7af;border-radius:5px;padding:6px 8px;background:white;color:#20352f}label{font-size:.86rem;font-weight:600}textarea{width:100%}.choices{margin:16px 0}button{cursor:pointer;background:#215e50;color:white}details{background:#fff;border:1px solid #d4dfd8;border-radius:8px;margin:.5rem 0}summary{padding:12px 15px;cursor:pointer;font-weight:600}summary small{display:block;margin-left:1rem}details[open] summary{border-bottom:1px solid #e1e7e2}.body{padding:12px 18px}.email{white-space:pre-wrap}mark{background:#ffedaf;color:#292515}ul{padding-left:1.25rem}a{color:#215e50}[hidden]{display:none!important}
+</style></head><body><main>
+<h1>{{TITLE}} email review</h1><p>Read the incoming email and the supplied facts before judging the reply. Highlighted phrases are values or time references the automatic check could not match.{{NOTE}}</p>
+<div class="controls"><label>View<select id="filter"><option value="sample">Random sample ({{SAMPLE}})</option><option value="flag">Flagged records ({{FLAGGED}})</option></select></label><button type="button" id="download">Export review decisions</button></div>
+<p id="progress" aria-live="polite"></p><p class="sub">Export before closing to keep a separate copy of your decisions.</p>
+{{CARDS}}
+</main><script>
+const cards=Array.from(document.querySelectorAll('.case'));
+const menu=document.getElementById('filter');
+const progress=document.getElementById('progress');
+const storageKey='private-email-review-{{SPLIT}}-{{DIGEST}}-v1';
+let answers={};
+try { answers=JSON.parse(localStorage.getItem(storageKey)||'{}')||{}; } catch {}
+function refresh(){
+  const visible=cards.filter(card=>card.dataset[menu.value]==='1');
+  for(const card of cards)card.hidden=card.dataset[menu.value]!=='1';
+  const completed=visible.filter(card=>['facts','voice','send'].every(k=>answers[card.dataset.line]?.[k])).length;
+  progress.textContent=completed+' of '+visible.length+' have all three decisions.';
+}
+for(const card of cards){
+  const id=card.dataset.line;
+  for(const el of card.querySelectorAll('[data-key]')){
+    const k=el.dataset.key;
+    el.value=answers[id]?.[k]||'';
+    el.addEventListener('input',()=>{
+      answers[id] ||= {};
+      answers[id][k]=el.value;
+      try{ localStorage.setItem(storageKey,JSON.stringify(answers)); }catch{}
+      refresh();
+    });
+  }
+}
+menu.addEventListener('change',refresh);
+document.getElementById('download').addEventListener('click',()=>{
+  const rows=cards.filter(card=>Object.values(answers[card.dataset.line]||{}).some(Boolean)).map(card=>({
+    line:Number(card.dataset.line),random_sample:card.dataset.sample==='1',...answers[card.dataset.line]
+  }));
+  const doc={split:'{{SPLIT}}',split_sha256:'{{DIGEST}}',decisions:rows};
+  const url=URL.createObjectURL(new Blob([JSON.stringify(doc,null,2)],{type:'application/json'}));
+  const a=document.createElement('a');a.href=url;a.download='{{SPLIT}}-review-decisions.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+refresh();
+</script></body></html>
