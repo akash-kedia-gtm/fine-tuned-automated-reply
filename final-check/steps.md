@@ -5,7 +5,7 @@
 | 1 · Verify each exchange | Python JSON and SHA-256 | Check the original system prompt, roles, nonempty fields, and saved input schema. Match every line to the deduplicated candidate and its assigned campaign split. An optional reference folder enables a byte-for-byte check of the three files. |
 | 2 · Flag wording for a reader | Python regular expressions and saved rules | Compare reply numbers, units, and relative time expressions with the incoming email and supplied context. Flag replies outside the saved length range or matching configured privacy or wording patterns. |
 | 3 · Check language and duplicates | Apple Natural Language and Python | Detect the dominant language locally in both messages. Recompute exact duplicate keys and check that the two records in each previously flagged comparison belong to the same split. |
-| 4 · Draw the human sample | Python seeded random sampling | Draw 5% per split, rounding up, without replacement. The saved sample has 30 training, 4 validation, and 4 test exchanges. Human decisions begin blank. |
+| 4 · Draw the human sample | Python seeded random sampling | Draw 5% per split, rounding up, without replacement. The saved sample has 30 training, 4 validation, and 4 test exchanges. The reviewer confirmed all 38 were good to go. The [scorecard](human-review.csv) records each overall outcome. |
 
 For example, if an input mentions only *five seats* and the reply mentions *ten seats*, the script highlights *ten seats* so a reviewer can check whether it is a claim, suggestion, or calculation.
 
@@ -25,4 +25,4 @@ python3 final-check/check_dataset.py \
 
 The output folder must be new. Add `--compare /path/to/reference/splits` to verify a second set of copies. The run writes a local findings report and three private review pages with both random-sample and flagged-record views.
 
-[Read the measured findings and start the review](README.md)
+[Read the findings and human review sign-off](README.md)
