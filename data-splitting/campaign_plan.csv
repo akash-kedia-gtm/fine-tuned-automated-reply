@@ -1,0 +1,37 @@
+campaign,split
+AI Credit Capacity and Usage,train
+AI Prospecting and Draft Review,test
+Account Expansion and Renewal,validation
+CRM Records and Data Model,train
+Calling and Callback Setup,validation
+Connected Inbox and Email Activity,train
+Customer Rollout and Handoff,train
+Deal Approvals and Controls,train
+Deal Collaboration and Revenue Credit,train
+Deal Pipeline and Stage Design,train
+Deal Plans and Progression,test
+Discovery Playbooks and Sales Coaching,train
+Forecasting and Sales Reporting,train
+Inbound Lead Capture and Routing,train
+Lead and Deal Scoring,test
+Marketing Email and Subscription Eligibility,train
+Meeting Notes and Conversation Intelligence,train
+Meeting Scheduling,test
+Month-End Order Review,train
+Outbound Message Test,train
+Partner and Inbound Attribution,train
+Quoting and Quote-to-Cash,train
+Sales Discovery and Evaluation,validation
+Sales Documents and Messaging Assets,test
+Sales Outreach and Message Review,train
+Sales Proposal and Commercial Review,train
+Sales Sequences and Follow-Up,train
+Sales Team Enablement,train
+Sales Workspace and Lead Management,train
+Salesforce Coexistence and Integration,train
+"Seats, Plans, and Permissions",train
+Security and Data Review,test
+Spreadsheet-to-CRM Migration,train
+Target Accounts and Buyer Signals,train
+Technical Discovery,train
+Workflow Automation and Task Design,train
