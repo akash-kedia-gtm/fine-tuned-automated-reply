@@ -1,0 +1,18 @@
+{
+  "balanced.jsonl": "c723df15e7779c78891896863b9d822ac76fc75ee7473b4f0a1b5c2decbbb73d",
+  "cleaned.jsonl": "90f64e2a3dc303f3d20c8d7023dfbf8af31dc4a372306831204b4fbe2aa8f0b4",
+  "deduplicated.jsonl": "00be4795112d769188330e3183284aac38d2d7f9483bad574c5f6ce65d8a6d40",
+  "input/fixture-key.csv": "ce432fa09d935568d013c3937ff9768ce47e656ee6a15754a35ef5015e51e556",
+  "input/raw-export.txt": "2d24cbc4b57f64868047a32fa61b6bfac9b701b15464e52345b496d25382f782",
+  "reports/audience-selection.csv": "cd7b878b34c68486b167068c6514919f09b76c6851583cfff7c1ec7e6398b654",
+  "reports/cleaning-ledger.csv": "1b3915dac6e5f20e3322814d5859d6795f9583210166b6976d6e8a4f82c78c5c",
+  "reports/cleaning-review.csv": "25a9d1cd9fcc0e391ec7892b051ea17eb084ddccff3ea193968b9f708866f20e",
+  "reports/cross-split-review.csv": "b4a19e8bce4ec8bccbe445d693460265a3c0203b47527b7384aa26afcf13f998",
+  "reports/human-review.csv": "80d0b7d39285fd3b6657a3ae6f0dbf45e6367f37540d78bafd6ff6916208193c",
+  "reports/removed.csv": "022b60eea6ea3324b8deaaa97ac93bbc9db8520777d0e9e87f1283ac4786d630",
+  "reports/similarity-decisions.csv": "4d185898f123c6d4daf3a3ffd092c3bd7e3d73363fdb1247ff8357488f975c11",
+  "reports/summary.json": "a8cbea491f9de0af8b99680d7218e41f147caaf131d7135b7107fa8478e0b868",
+  "splits/test.jsonl": "19a30bb756a78e875439f6f25077ced53625ccf4015b2408598fa2dfffd93fed",
+  "splits/train.jsonl": "8b78a7e360d1e99eb7e1053304f168bfa72e3904ac09115ae362009e9558ce8c",
+  "splits/validation.jsonl": "9aaa05b3547e154356ba9bb10a79d2d2e61b3e36828eaf1cf9bd75621e465395"
+}

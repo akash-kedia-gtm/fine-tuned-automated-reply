@@ -1,0 +1,1131 @@
+row,campaign,audience,decision,assigned_campaign_split
+1,Workflow Automation and Task Design,Prospect,keep,train
+2,Quoting and Quote-to-Cash,Existing customer,keep,train
+3,Lead and Deal Scoring,Existing customer,exclude_for_balance,test
+4,Sales Outreach and Message Review,Prospect,keep,train
+5,Deal Approvals and Controls,Prospect,keep,train
+6,Sales Outreach and Message Review,Existing customer,exclude_for_balance,train
+7,Deal Pipeline and Stage Design,Existing customer,keep,train
+8,Sales Discovery and Evaluation,Existing customer,exclude_for_balance,validation
+9,Target Accounts and Buyer Signals,Internal teammate,keep,train
+10,Sales Workspace and Lead Management,Existing customer,exclude_for_balance,train
+11,Deal Collaboration and Revenue Credit,Prospect,keep,train
+12,Deal Collaboration and Revenue Credit,Prospect,exclude_for_balance,train
+13,Customer Rollout and Handoff,Existing customer,keep,train
+14,Month-End Order Review,Prospect,exclude_for_balance,train
+15,Deal Pipeline and Stage Design,Prospect,exclude_for_balance,train
+16,Sales Team Enablement,Existing customer,exclude_for_balance,train
+17,Sales Outreach and Message Review,Existing customer,keep,train
+18,Sales Team Enablement,Prospect,exclude_for_balance,train
+19,Meeting Scheduling,Prospect,exclude_for_balance,test
+20,Spreadsheet-to-CRM Migration,Prospect,exclude_for_balance,train
+21,Account Expansion and Renewal,Prospect,exclude_for_balance,validation
+22,Spreadsheet-to-CRM Migration,Existing customer,keep,train
+23,Technical Discovery,Prospect,keep,train
+24,Sales Workspace and Lead Management,Prospect,exclude_for_balance,train
+25,Deal Collaboration and Revenue Credit,Existing customer,exclude_for_balance,train
+26,Deal Plans and Progression,Existing customer,exclude_for_balance,test
+27,Quoting and Quote-to-Cash,Prospect,keep,train
+28,Sales Proposal and Commercial Review,Existing customer,keep,train
+29,CRM Records and Data Model,Prospect,exclude_for_balance,train
+30,Inbound Lead Capture and Routing,Internal teammate,keep,train
+31,Calling and Callback Setup,Existing customer,exclude_for_balance,validation
+32,Connected Inbox and Email Activity,Prospect,keep,train
+33,AI Prospecting and Draft Review,Existing customer,keep,test
+34,Calling and Callback Setup,Existing customer,keep,validation
+35,Month-End Order Review,Prospect,keep,train
+36,Marketing Email and Subscription Eligibility,Prospect,exclude_for_balance,train
+37,Salesforce Coexistence and Integration,Existing customer,keep,train
+38,Sales Workspace and Lead Management,Existing customer,exclude_for_balance,train
+39,Deal Plans and Progression,Existing customer,exclude_for_balance,test
+40,Security and Data Review,Existing customer,keep,test
+41,Sales Discovery and Evaluation,Prospect,keep,validation
+42,Inbound Lead Capture and Routing,Prospect,keep,train
+43,Account Expansion and Renewal,Prospect,keep,validation
+44,Partner and Inbound Attribution,Existing customer,keep,train
+45,Calling and Callback Setup,Prospect,exclude_for_balance,validation
+46,Security and Data Review,Prospect,exclude_for_balance,test
+47,Deal Approvals and Controls,Prospect,keep,train
+48,Target Accounts and Buyer Signals,Existing customer,keep,train
+49,Deal Collaboration and Revenue Credit,Prospect,keep,train
+50,Sales Team Enablement,Prospect,keep,train
+51,Account Expansion and Renewal,Prospect,keep,validation
+52,Partner and Inbound Attribution,Prospect,keep,train
+53,Marketing Email and Subscription Eligibility,Prospect,keep,train
+54,Customer Rollout and Handoff,Existing customer,keep,train
+55,Outbound Message Test,Prospect,exclude_for_balance,train
+56,Meeting Notes and Conversation Intelligence,Existing customer,exclude_for_balance,train
+57,Month-End Order Review,Prospect,exclude_for_balance,train
+58,"Seats, Plans, and Permissions",Existing customer,keep,train
+59,Sales Discovery and Evaluation,Prospect,keep,validation
+60,Outbound Message Test,Existing customer,keep,train
+61,Spreadsheet-to-CRM Migration,Prospect,keep,train
+62,Salesforce Coexistence and Integration,Existing customer,exclude_for_balance,train
+63,Spreadsheet-to-CRM Migration,Existing customer,keep,train
+64,Deal Collaboration and Revenue Credit,Existing customer,keep,train
+65,Sales Sequences and Follow-Up,Prospect,keep,train
+66,Connected Inbox and Email Activity,Internal teammate,keep,train
+67,CRM Records and Data Model,Existing customer,keep,train
+68,Spreadsheet-to-CRM Migration,Existing customer,keep,train
+69,Deal Collaboration and Revenue Credit,Prospect,keep,train
+70,Deal Pipeline and Stage Design,Internal teammate,keep,train
+71,Connected Inbox and Email Activity,Existing customer,keep,train
+72,Meeting Notes and Conversation Intelligence,Prospect,exclude_for_balance,train
+73,Calling and Callback Setup,Existing customer,keep,validation
+74,Account Expansion and Renewal,Prospect,keep,validation
+75,Lead and Deal Scoring,Prospect,keep,test
+76,Calling and Callback Setup,Prospect,exclude_for_balance,validation
+77,Marketing Email and Subscription Eligibility,Existing customer,exclude_for_balance,train
+78,Calling and Callback Setup,Prospect,exclude_for_balance,validation
+79,Month-End Order Review,Existing customer,keep,train
+80,Customer Rollout and Handoff,Existing customer,exclude_for_balance,train
+81,Sales Proposal and Commercial Review,Prospect,keep,train
+82,Outbound Message Test,Internal teammate,keep,train
+83,Security and Data Review,Prospect,keep,test
+84,Lead and Deal Scoring,Prospect,exclude_for_balance,test
+85,Sales Proposal and Commercial Review,Existing customer,exclude_for_balance,train
+86,Meeting Scheduling,Existing customer,exclude_for_balance,test
+87,AI Credit Capacity and Usage,Prospect,keep,train
+88,Account Expansion and Renewal,Prospect,exclude_for_balance,validation
+89,Deal Plans and Progression,Existing customer,exclude_for_balance,test
+90,Sales Documents and Messaging Assets,Existing customer,exclude_for_balance,test
+91,"Seats, Plans, and Permissions",Prospect,keep,train
+92,Calling and Callback Setup,Existing customer,keep,validation
+93,AI Prospecting and Draft Review,Existing customer,exclude_for_balance,test
+94,Sales Discovery and Evaluation,Existing customer,keep,validation
+95,Salesforce Coexistence and Integration,Prospect,keep,train
+96,Forecasting and Sales Reporting,Existing customer,keep,train
+97,"Seats, Plans, and Permissions",Existing customer,keep,train
+98,"Seats, Plans, and Permissions",Internal teammate,keep,train
+99,Workflow Automation and Task Design,Prospect,keep,train
+100,Calling and Callback Setup,Prospect,exclude_for_balance,validation
+101,Workflow Automation and Task Design,Existing customer,exclude_for_balance,train
+102,Outbound Message Test,Prospect,keep,train
+103,CRM Records and Data Model,Existing customer,exclude_for_balance,train
+104,Security and Data Review,Prospect,exclude_for_balance,test
+105,Account Expansion and Renewal,Prospect,keep,validation
+106,Sales Discovery and Evaluation,Existing customer,exclude_for_balance,validation
+107,Sales Outreach and Message Review,Existing customer,exclude_for_balance,train
+108,Connected Inbox and Email Activity,Existing customer,keep,train
+109,Deal Plans and Progression,Prospect,exclude_for_balance,test
+110,Deal Collaboration and Revenue Credit,Existing customer,keep,train
+111,Sales Team Enablement,Existing customer,keep,train
+112,Workflow Automation and Task Design,Existing customer,keep,train
+113,Connected Inbox and Email Activity,Prospect,keep,train
+114,Meeting Notes and Conversation Intelligence,Prospect,keep,train
+115,Sales Proposal and Commercial Review,Prospect,keep,train
+116,Inbound Lead Capture and Routing,Prospect,keep,train
+117,Customer Rollout and Handoff,Prospect,keep,train
+118,Sales Proposal and Commercial Review,Existing customer,exclude_for_balance,train
+119,Customer Rollout and Handoff,Existing customer,exclude_for_balance,train
+120,AI Credit Capacity and Usage,Prospect,exclude_for_balance,train
+122,Sales Workspace and Lead Management,Prospect,keep,train
+124,Sales Discovery and Evaluation,Prospect,keep,validation
+125,Deal Collaboration and Revenue Credit,Prospect,keep,train
+127,Salesforce Coexistence and Integration,Existing customer,exclude_for_balance,train
+128,Lead and Deal Scoring,Existing customer,keep,test
+129,Sales Discovery and Evaluation,Existing customer,exclude_for_balance,validation
+130,Inbound Lead Capture and Routing,Existing customer,exclude_for_balance,train
+131,AI Credit Capacity and Usage,Existing customer,keep,train
+132,Forecasting and Sales Reporting,Prospect,exclude_for_balance,train
+133,Deal Pipeline and Stage Design,Existing customer,keep,train
+134,Marketing Email and Subscription Eligibility,Prospect,exclude_for_balance,train
+135,Discovery Playbooks and Sales Coaching,Existing customer,exclude_for_balance,train
+137,AI Prospecting and Draft Review,Prospect,keep,test
+138,Sales Workspace and Lead Management,Prospect,keep,train
+139,Target Accounts and Buyer Signals,Prospect,keep,train
+140,Account Expansion and Renewal,Prospect,exclude_for_balance,validation
+141,"Seats, Plans, and Permissions",Existing customer,exclude_for_balance,train
+142,Sales Discovery and Evaluation,Existing customer,exclude_for_balance,validation
+143,Security and Data Review,Prospect,exclude_for_balance,test
+144,Sales Workspace and Lead Management,Existing customer,exclude_for_balance,train
+145,Calling and Callback Setup,Existing customer,keep,validation
+146,CRM Records and Data Model,Prospect,exclude_for_balance,train
+147,Forecasting and Sales Reporting,Existing customer,keep,train
+149,Calling and Callback Setup,Prospect,keep,validation
+150,Meeting Scheduling,Existing customer,exclude_for_balance,test
+151,Calling and Callback Setup,Prospect,keep,validation
+152,Sales Proposal and Commercial Review,Existing customer,keep,train
+153,Lead and Deal Scoring,Prospect,exclude_for_balance,test
+154,Meeting Scheduling,Existing customer,keep,test
+155,Sales Documents and Messaging Assets,Existing customer,keep,test
+156,Outbound Message Test,Existing customer,keep,train
+157,Inbound Lead Capture and Routing,Prospect,keep,train
+159,AI Credit Capacity and Usage,Existing customer,keep,train
+160,CRM Records and Data Model,Existing customer,exclude_for_balance,train
+163,Deal Approvals and Controls,Prospect,keep,train
+164,Sales Sequences and Follow-Up,Prospect,keep,train
+165,Sales Outreach and Message Review,Existing customer,exclude_for_balance,train
+166,Meeting Notes and Conversation Intelligence,Existing customer,keep,train
+168,Sales Outreach and Message Review,Prospect,exclude_for_balance,train
+169,Quoting and Quote-to-Cash,Existing customer,keep,train
+170,Customer Rollout and Handoff,Existing customer,keep,train
+171,Deal Plans and Progression,Existing customer,keep,test
+172,Partner and Inbound Attribution,Prospect,keep,train
+173,Calling and Callback Setup,Prospect,exclude_for_balance,validation
+174,Forecasting and Sales Reporting,Internal teammate,keep,train
+175,Outbound Message Test,Existing customer,keep,train
+176,AI Credit Capacity and Usage,Prospect,keep,train
+177,Sales Documents and Messaging Assets,Prospect,exclude_for_balance,test
+178,Deal Plans and Progression,Internal teammate,keep,test
+179,AI Prospecting and Draft Review,Existing customer,keep,test
+180,Salesforce Coexistence and Integration,Internal teammate,keep,train
+181,Workflow Automation and Task Design,Prospect,exclude_for_balance,train
+182,Month-End Order Review,Prospect,keep,train
+183,Account Expansion and Renewal,Prospect,keep,validation
+184,Workflow Automation and Task Design,Existing customer,exclude_for_balance,train
+186,Outbound Message Test,Prospect,keep,train
+187,Sales Documents and Messaging Assets,Existing customer,keep,test
+188,Sales Workspace and Lead Management,Existing customer,keep,train
+189,CRM Records and Data Model,Prospect,keep,train
+190,Calling and Callback Setup,Prospect,exclude_for_balance,validation
+191,Lead and Deal Scoring,Existing customer,exclude_for_balance,test
+192,Deal Collaboration and Revenue Credit,Existing customer,keep,train
+193,Technical Discovery,Prospect,exclude_for_balance,train
+194,Sales Team Enablement,Prospect,exclude_for_balance,train
+195,Connected Inbox and Email Activity,Existing customer,keep,train
+196,Deal Approvals and Controls,Existing customer,keep,train
+198,Account Expansion and Renewal,Internal teammate,keep,validation
+199,AI Prospecting and Draft Review,Existing customer,exclude_for_balance,test
+200,Partner and Inbound Attribution,Prospect,keep,train
+201,Sales Discovery and Evaluation,Prospect,keep,validation
+202,CRM Records and Data Model,Prospect,keep,train
+203,Security and Data Review,Existing customer,keep,test
+204,Quoting and Quote-to-Cash,Existing customer,keep,train
+205,Target Accounts and Buyer Signals,Existing customer,keep,train
+206,Workflow Automation and Task Design,Prospect,exclude_for_balance,train
+207,Salesforce Coexistence and Integration,Prospect,keep,train
+208,Sales Team Enablement,Existing customer,exclude_for_balance,train
+209,Inbound Lead Capture and Routing,Existing customer,exclude_for_balance,train
+210,Month-End Order Review,Existing customer,keep,train
+211,Sales Outreach and Message Review,Existing customer,keep,train
+213,CRM Records and Data Model,Existing customer,keep,train
+215,Calling and Callback Setup,Prospect,keep,validation
+216,Customer Rollout and Handoff,Existing customer,keep,train
+217,Deal Pipeline and Stage Design,Existing customer,exclude_for_balance,train
+218,Sales Workspace and Lead Management,Prospect,keep,train
+219,Lead and Deal Scoring,Existing customer,exclude_for_balance,test
+220,Sales Team Enablement,Existing customer,keep,train
+221,Calling and Callback Setup,Existing customer,keep,validation
+223,"Seats, Plans, and Permissions",Prospect,keep,train
+224,Sales Discovery and Evaluation,Existing customer,exclude_for_balance,validation
+225,Sales Sequences and Follow-Up,Existing customer,keep,train
+226,Workflow Automation and Task Design,Existing customer,keep,train
+228,Deal Approvals and Controls,Existing customer,keep,train
+230,Connected Inbox and Email Activity,Internal teammate,keep,train
+231,Deal Collaboration and Revenue Credit,Prospect,exclude_for_balance,train
+232,Deal Approvals and Controls,Prospect,keep,train
+233,Salesforce Coexistence and Integration,Existing customer,keep,train
+234,AI Credit Capacity and Usage,Prospect,exclude_for_balance,train
+235,"Seats, Plans, and Permissions",Prospect,keep,train
+236,Sales Outreach and Message Review,Prospect,exclude_for_balance,train
+237,Connected Inbox and Email Activity,Prospect,keep,train
+238,Spreadsheet-to-CRM Migration,Prospect,keep,train
+239,Sales Outreach and Message Review,Prospect,keep,train
+240,Quoting and Quote-to-Cash,Existing customer,keep,train
+241,Connected Inbox and Email Activity,Existing customer,keep,train
+242,Deal Pipeline and Stage Design,Existing customer,keep,train
+243,Quoting and Quote-to-Cash,Existing customer,exclude_for_balance,train
+244,Sales Outreach and Message Review,Existing customer,keep,train
+245,Discovery Playbooks and Sales Coaching,Prospect,keep,train
+246,Customer Rollout and Handoff,Prospect,keep,train
+247,Inbound Lead Capture and Routing,Prospect,keep,train
+249,Customer Rollout and Handoff,Existing customer,keep,train
+250,Connected Inbox and Email Activity,Existing customer,exclude_for_balance,train
+251,Sales Outreach and Message Review,Prospect,keep,train
+253,Sales Sequences and Follow-Up,Existing customer,exclude_for_balance,train
+254,Sales Team Enablement,Internal teammate,keep,train
+255,Calling and Callback Setup,Existing customer,keep,validation
+256,CRM Records and Data Model,Existing customer,exclude_for_balance,train
+257,AI Prospecting and Draft Review,Existing customer,keep,test
+258,Marketing Email and Subscription Eligibility,Prospect,keep,train
+259,Marketing Email and Subscription Eligibility,Prospect,keep,train
+260,Target Accounts and Buyer Signals,Existing customer,keep,train
+261,Sales Workspace and Lead Management,Prospect,keep,train
+262,Meeting Notes and Conversation Intelligence,Prospect,keep,train
+263,Deal Plans and Progression,Existing customer,keep,test
+264,Calling and Callback Setup,Existing customer,exclude_for_balance,validation
+265,Sales Team Enablement,Existing customer,exclude_for_balance,train
+266,Sales Discovery and Evaluation,Existing customer,exclude_for_balance,validation
+267,Technical Discovery,Prospect,keep,train
+268,Deal Pipeline and Stage Design,Prospect,keep,train
+269,Marketing Email and Subscription Eligibility,Prospect,keep,train
+270,Target Accounts and Buyer Signals,Existing customer,keep,train
+271,Meeting Notes and Conversation Intelligence,Internal teammate,keep,train
+273,AI Credit Capacity and Usage,Prospect,exclude_for_balance,train
+274,Deal Plans and Progression,Prospect,keep,test
+277,Outbound Message Test,Prospect,keep,train
+278,Inbound Lead Capture and Routing,Existing customer,keep,train
+279,Technical Discovery,Existing customer,keep,train
+280,Deal Plans and Progression,Prospect,keep,test
+281,Target Accounts and Buyer Signals,Existing customer,keep,train
+282,Forecasting and Sales Reporting,Existing customer,keep,train
+283,Sales Discovery and Evaluation,Existing customer,exclude_for_balance,validation
+285,Sales Sequences and Follow-Up,Prospect,exclude_for_balance,train
+286,Quoting and Quote-to-Cash,Prospect,keep,train
+287,Salesforce Coexistence and Integration,Prospect,keep,train
+288,Security and Data Review,Prospect,keep,test
+289,Month-End Order Review,Internal teammate,keep,train
+290,Sales Sequences and Follow-Up,Existing customer,keep,train
+291,Connected Inbox and Email Activity,Prospect,exclude_for_balance,train
+292,Workflow Automation and Task Design,Prospect,keep,train
+294,Month-End Order Review,Existing customer,exclude_for_balance,train
+295,Account Expansion and Renewal,Existing customer,exclude_for_balance,validation
+297,CRM Records and Data Model,Existing customer,keep,train
+298,Partner and Inbound Attribution,Prospect,keep,train
+300,Salesforce Coexistence and Integration,Existing customer,keep,train
+301,Meeting Notes and Conversation Intelligence,Prospect,keep,train
+303,Sales Team Enablement,Prospect,keep,train
+304,Sales Documents and Messaging Assets,Existing customer,exclude_for_balance,test
+305,Technical Discovery,Existing customer,exclude_for_balance,train
+306,Sales Team Enablement,Prospect,keep,train
+308,Salesforce Coexistence and Integration,Prospect,keep,train
+310,Deal Collaboration and Revenue Credit,Internal teammate,keep,train
+312,AI Prospecting and Draft Review,Prospect,exclude_for_balance,test
+313,Sales Sequences and Follow-Up,Prospect,keep,train
+314,Month-End Order Review,Prospect,keep,train
+315,Sales Sequences and Follow-Up,Existing customer,keep,train
+316,Sales Workspace and Lead Management,Existing customer,keep,train
+317,Deal Pipeline and Stage Design,Existing customer,keep,train
+319,Deal Pipeline and Stage Design,Prospect,keep,train
+320,AI Credit Capacity and Usage,Internal teammate,keep,train
+322,Partner and Inbound Attribution,Internal teammate,keep,train
+323,CRM Records and Data Model,Existing customer,keep,train
+324,CRM Records and Data Model,Existing customer,keep,train
+325,Forecasting and Sales Reporting,Existing customer,keep,train
+326,Deal Plans and Progression,Existing customer,keep,test
+327,Deal Approvals and Controls,Existing customer,keep,train
+328,Sales Workspace and Lead Management,Prospect,exclude_for_balance,train
+329,Customer Rollout and Handoff,Existing customer,exclude_for_balance,train
+330,Lead and Deal Scoring,Prospect,exclude_for_balance,test
+331,Connected Inbox and Email Activity,Existing customer,exclude_for_balance,train
+332,Sales Proposal and Commercial Review,Existing customer,exclude_for_balance,train
+333,Forecasting and Sales Reporting,Existing customer,keep,train
+334,Sales Discovery and Evaluation,Existing customer,keep,validation
+335,Marketing Email and Subscription Eligibility,Prospect,keep,train
+336,Lead and Deal Scoring,Existing customer,keep,test
+338,"Seats, Plans, and Permissions",Prospect,keep,train
+339,Customer Rollout and Handoff,Prospect,keep,train
+340,Account Expansion and Renewal,Existing customer,exclude_for_balance,validation
+341,Discovery Playbooks and Sales Coaching,Prospect,keep,train
+342,Outbound Message Test,Prospect,keep,train
+343,Customer Rollout and Handoff,Existing customer,keep,train
+344,Calling and Callback Setup,Existing customer,exclude_for_balance,validation
+347,Sales Documents and Messaging Assets,Internal teammate,keep,test
+349,Customer Rollout and Handoff,Prospect,exclude_for_balance,train
+350,Inbound Lead Capture and Routing,Prospect,keep,train
+351,Customer Rollout and Handoff,Prospect,keep,train
+352,Deal Approvals and Controls,Existing customer,exclude_for_balance,train
+353,Forecasting and Sales Reporting,Existing customer,exclude_for_balance,train
+356,Salesforce Coexistence and Integration,Prospect,keep,train
+357,AI Prospecting and Draft Review,Prospect,exclude_for_balance,test
+358,Salesforce Coexistence and Integration,Existing customer,keep,train
+359,Forecasting and Sales Reporting,Existing customer,keep,train
+360,Quoting and Quote-to-Cash,Prospect,exclude_for_balance,train
+361,Target Accounts and Buyer Signals,Existing customer,exclude_for_balance,train
+363,Quoting and Quote-to-Cash,Prospect,keep,train
+364,Calling and Callback Setup,Prospect,keep,validation
+366,Forecasting and Sales Reporting,Prospect,keep,train
+368,Sales Proposal and Commercial Review,Prospect,exclude_for_balance,train
+369,Sales Workspace and Lead Management,Existing customer,keep,train
+370,Discovery Playbooks and Sales Coaching,Prospect,exclude_for_balance,train
+371,Deal Collaboration and Revenue Credit,Internal teammate,keep,train
+372,Sales Sequences and Follow-Up,Prospect,exclude_for_balance,train
+373,Lead and Deal Scoring,Internal teammate,keep,test
+374,Deal Approvals and Controls,Existing customer,exclude_for_balance,train
+375,Calling and Callback Setup,Existing customer,exclude_for_balance,validation
+377,Account Expansion and Renewal,Prospect,keep,validation
+378,Salesforce Coexistence and Integration,Existing customer,exclude_for_balance,train
+380,Target Accounts and Buyer Signals,Existing customer,exclude_for_balance,train
+381,AI Prospecting and Draft Review,Prospect,exclude_for_balance,test
+382,Salesforce Coexistence and Integration,Existing customer,exclude_for_balance,train
+383,Outbound Message Test,Existing customer,keep,train
+384,Forecasting and Sales Reporting,Prospect,keep,train
+385,Deal Plans and Progression,Internal teammate,keep,test
+386,Sales Discovery and Evaluation,Internal teammate,keep,validation
+387,Sales Discovery and Evaluation,Existing customer,exclude_for_balance,validation
+388,Sales Outreach and Message Review,Existing customer,keep,train
+389,Quoting and Quote-to-Cash,Existing customer,exclude_for_balance,train
+390,Target Accounts and Buyer Signals,Internal teammate,keep,train
+391,Security and Data Review,Existing customer,exclude_for_balance,test
+392,Connected Inbox and Email Activity,Existing customer,exclude_for_balance,train
+393,Sales Discovery and Evaluation,Prospect,keep,validation
+394,Partner and Inbound Attribution,Prospect,keep,train
+395,Spreadsheet-to-CRM Migration,Prospect,exclude_for_balance,train
+396,Deal Plans and Progression,Existing customer,exclude_for_balance,test
+397,Month-End Order Review,Prospect,keep,train
+398,Month-End Order Review,Existing customer,keep,train
+400,Sales Discovery and Evaluation,Prospect,keep,validation
+401,AI Prospecting and Draft Review,Prospect,exclude_for_balance,test
+402,Workflow Automation and Task Design,Existing customer,keep,train
+403,Security and Data Review,Prospect,exclude_for_balance,test
+404,AI Prospecting and Draft Review,Existing customer,exclude_for_balance,test
+405,Quoting and Quote-to-Cash,Prospect,exclude_for_balance,train
+406,Target Accounts and Buyer Signals,Internal teammate,keep,train
+407,Calling and Callback Setup,Prospect,keep,validation
+409,Inbound Lead Capture and Routing,Prospect,keep,train
+411,Deal Plans and Progression,Existing customer,keep,test
+412,"Seats, Plans, and Permissions",Existing customer,keep,train
+413,Target Accounts and Buyer Signals,Prospect,keep,train
+415,AI Credit Capacity and Usage,Existing customer,keep,train
+416,Sales Discovery and Evaluation,Prospect,exclude_for_balance,validation
+417,Security and Data Review,Existing customer,exclude_for_balance,test
+418,Partner and Inbound Attribution,Prospect,exclude_for_balance,train
+419,Discovery Playbooks and Sales Coaching,Existing customer,keep,train
+420,Forecasting and Sales Reporting,Existing customer,exclude_for_balance,train
+421,Sales Documents and Messaging Assets,Prospect,keep,test
+422,Account Expansion and Renewal,Prospect,keep,validation
+423,Technical Discovery,Prospect,keep,train
+424,Marketing Email and Subscription Eligibility,Existing customer,keep,train
+425,Month-End Order Review,Existing customer,keep,train
+426,CRM Records and Data Model,Prospect,keep,train
+427,Sales Outreach and Message Review,Existing customer,exclude_for_balance,train
+428,Outbound Message Test,Internal teammate,keep,train
+430,Meeting Notes and Conversation Intelligence,Existing customer,keep,train
+431,AI Prospecting and Draft Review,Existing customer,exclude_for_balance,test
+432,Deal Pipeline and Stage Design,Existing customer,exclude_for_balance,train
+433,Discovery Playbooks and Sales Coaching,Prospect,keep,train
+434,Technical Discovery,Internal teammate,keep,train
+436,Calling and Callback Setup,Prospect,keep,validation
+437,Account Expansion and Renewal,Prospect,keep,validation
+438,Month-End Order Review,Prospect,keep,train
+439,Calling and Callback Setup,Existing customer,exclude_for_balance,validation
+440,Account Expansion and Renewal,Existing customer,exclude_for_balance,validation
+442,Sales Proposal and Commercial Review,Existing customer,keep,train
+443,Sales Sequences and Follow-Up,Prospect,keep,train
+444,Quoting and Quote-to-Cash,Internal teammate,keep,train
+445,Target Accounts and Buyer Signals,Prospect,keep,train
+446,Connected Inbox and Email Activity,Existing customer,exclude_for_balance,train
+447,CRM Records and Data Model,Prospect,keep,train
+448,Sales Workspace and Lead Management,Prospect,keep,train
+449,Deal Collaboration and Revenue Credit,Prospect,keep,train
+451,CRM Records and Data Model,Prospect,keep,train
+452,Sales Discovery and Evaluation,Existing customer,exclude_for_balance,validation
+453,Inbound Lead Capture and Routing,Existing customer,keep,train
+454,Sales Workspace and Lead Management,Existing customer,keep,train
+455,Outbound Message Test,Existing customer,exclude_for_balance,train
+457,Account Expansion and Renewal,Prospect,exclude_for_balance,validation
+458,Sales Outreach and Message Review,Existing customer,keep,train
+459,AI Prospecting and Draft Review,Prospect,exclude_for_balance,test
+460,Calling and Callback Setup,Internal teammate,keep,validation
+461,Partner and Inbound Attribution,Prospect,keep,train
+462,Calling and Callback Setup,Prospect,keep,validation
+463,Deal Approvals and Controls,Internal teammate,keep,train
+465,Sales Sequences and Follow-Up,Prospect,keep,train
+466,Outbound Message Test,Prospect,exclude_for_balance,train
+467,Meeting Scheduling,Prospect,exclude_for_balance,test
+468,Lead and Deal Scoring,Existing customer,keep,test
+469,Sales Proposal and Commercial Review,Prospect,keep,train
+470,Sales Outreach and Message Review,Existing customer,keep,train
+472,Sales Outreach and Message Review,Existing customer,keep,train
+473,Account Expansion and Renewal,Prospect,exclude_for_balance,validation
+474,Sales Outreach and Message Review,Internal teammate,keep,train
+475,Account Expansion and Renewal,Prospect,exclude_for_balance,validation
+476,Sales Documents and Messaging Assets,Prospect,exclude_for_balance,test
+477,Forecasting and Sales Reporting,Existing customer,exclude_for_balance,train
+478,Sales Documents and Messaging Assets,Existing customer,keep,test
+479,Deal Plans and Progression,Existing customer,exclude_for_balance,test
+480,Sales Discovery and Evaluation,Prospect,exclude_for_balance,validation
+481,Sales Workspace and Lead Management,Internal teammate,keep,train
+483,Deal Collaboration and Revenue Credit,Internal teammate,keep,train
+484,Meeting Notes and Conversation Intelligence,Prospect,keep,train
+485,Spreadsheet-to-CRM Migration,Prospect,keep,train
+486,Sales Workspace and Lead Management,Existing customer,keep,train
+487,Outbound Message Test,Prospect,keep,train
+488,Discovery Playbooks and Sales Coaching,Existing customer,keep,train
+489,Sales Outreach and Message Review,Internal teammate,keep,train
+491,Sales Workspace and Lead Management,Existing customer,exclude_for_balance,train
+492,Customer Rollout and Handoff,Prospect,keep,train
+494,Deal Approvals and Controls,Prospect,keep,train
+495,AI Credit Capacity and Usage,Prospect,keep,train
+497,Meeting Scheduling,Existing customer,exclude_for_balance,test
+499,Workflow Automation and Task Design,Prospect,keep,train
+500,AI Credit Capacity and Usage,Existing customer,keep,train
+501,CRM Records and Data Model,Prospect,keep,train
+503,Sales Outreach and Message Review,Existing customer,exclude_for_balance,train
+504,Forecasting and Sales Reporting,Existing customer,keep,train
+505,Technical Discovery,Existing customer,keep,train
+507,Deal Approvals and Controls,Existing customer,keep,train
+508,Deal Collaboration and Revenue Credit,Prospect,keep,train
+509,Meeting Scheduling,Prospect,exclude_for_balance,test
+510,Forecasting and Sales Reporting,Prospect,keep,train
+511,Technical Discovery,Existing customer,exclude_for_balance,train
+512,AI Credit Capacity and Usage,Prospect,keep,train
+513,"Seats, Plans, and Permissions",Prospect,keep,train
+514,Calling and Callback Setup,Internal teammate,keep,validation
+515,Sales Outreach and Message Review,Existing customer,keep,train
+516,Quoting and Quote-to-Cash,Prospect,keep,train
+517,Partner and Inbound Attribution,Existing customer,keep,train
+518,Inbound Lead Capture and Routing,Existing customer,keep,train
+519,Sales Documents and Messaging Assets,Existing customer,keep,test
+520,Deal Approvals and Controls,Prospect,keep,train
+521,Sales Outreach and Message Review,Prospect,keep,train
+522,"Seats, Plans, and Permissions",Prospect,keep,train
+523,Sales Discovery and Evaluation,Internal teammate,keep,validation
+524,Deal Pipeline and Stage Design,Prospect,keep,train
+525,Discovery Playbooks and Sales Coaching,Existing customer,keep,train
+526,Workflow Automation and Task Design,Existing customer,keep,train
+528,Calling and Callback Setup,Internal teammate,keep,validation
+529,Connected Inbox and Email Activity,Internal teammate,keep,train
+531,Sales Proposal and Commercial Review,Prospect,exclude_for_balance,train
+532,Meeting Notes and Conversation Intelligence,Existing customer,exclude_for_balance,train
+533,Sales Sequences and Follow-Up,Prospect,keep,train
+534,Connected Inbox and Email Activity,Prospect,keep,train
+535,Security and Data Review,Existing customer,exclude_for_balance,test
+536,Spreadsheet-to-CRM Migration,Prospect,keep,train
+537,Security and Data Review,Existing customer,keep,test
+538,Month-End Order Review,Prospect,keep,train
+539,Calling and Callback Setup,Prospect,keep,validation
+541,Sales Workspace and Lead Management,Existing customer,keep,train
+542,Sales Outreach and Message Review,Prospect,keep,train
+543,Quoting and Quote-to-Cash,Prospect,keep,train
+544,Sales Team Enablement,Existing customer,keep,train
+546,AI Credit Capacity and Usage,Prospect,keep,train
+547,Customer Rollout and Handoff,Existing customer,keep,train
+548,Forecasting and Sales Reporting,Prospect,exclude_for_balance,train
+549,Discovery Playbooks and Sales Coaching,Prospect,exclude_for_balance,train
+550,Sales Documents and Messaging Assets,Existing customer,exclude_for_balance,test
+551,Sales Workspace and Lead Management,Existing customer,exclude_for_balance,train
+552,Forecasting and Sales Reporting,Prospect,keep,train
+554,Sales Team Enablement,Existing customer,exclude_for_balance,train
+555,Account Expansion and Renewal,Prospect,keep,validation
+557,Sales Outreach and Message Review,Prospect,exclude_for_balance,train
+560,Target Accounts and Buyer Signals,Prospect,exclude_for_balance,train
+561,Calling and Callback Setup,Prospect,keep,validation
+562,Deal Pipeline and Stage Design,Existing customer,keep,train
+563,Meeting Notes and Conversation Intelligence,Internal teammate,keep,train
+564,Spreadsheet-to-CRM Migration,Prospect,exclude_for_balance,train
+565,AI Prospecting and Draft Review,Prospect,exclude_for_balance,test
+568,Sales Discovery and Evaluation,Prospect,exclude_for_balance,validation
+569,Lead and Deal Scoring,Prospect,keep,test
+570,Deal Pipeline and Stage Design,Prospect,exclude_for_balance,train
+571,Deal Approvals and Controls,Existing customer,keep,train
+572,Target Accounts and Buyer Signals,Prospect,keep,train
+574,Marketing Email and Subscription Eligibility,Existing customer,keep,train
+575,Quoting and Quote-to-Cash,Existing customer,keep,train
+577,Sales Team Enablement,Existing customer,keep,train
+578,Partner and Inbound Attribution,Existing customer,keep,train
+579,Spreadsheet-to-CRM Migration,Existing customer,keep,train
+580,Deal Collaboration and Revenue Credit,Existing customer,keep,train
+581,Forecasting and Sales Reporting,Existing customer,keep,train
+582,Sales Sequences and Follow-Up,Prospect,keep,train
+584,Salesforce Coexistence and Integration,Prospect,keep,train
+585,Inbound Lead Capture and Routing,Prospect,keep,train
+586,Outbound Message Test,Prospect,keep,train
+588,Sales Discovery and Evaluation,Existing customer,keep,validation
+589,Inbound Lead Capture and Routing,Prospect,exclude_for_balance,train
+590,Sales Team Enablement,Existing customer,keep,train
+593,AI Credit Capacity and Usage,Existing customer,exclude_for_balance,train
+594,Technical Discovery,Prospect,keep,train
+595,Partner and Inbound Attribution,Existing customer,exclude_for_balance,train
+597,Deal Pipeline and Stage Design,Prospect,exclude_for_balance,train
+599,Outbound Message Test,Existing customer,keep,train
+600,Sales Documents and Messaging Assets,Prospect,keep,test
+601,Sales Discovery and Evaluation,Existing customer,keep,validation
+603,Meeting Scheduling,Prospect,exclude_for_balance,test
+604,Deal Collaboration and Revenue Credit,Prospect,keep,train
+605,Salesforce Coexistence and Integration,Prospect,keep,train
+606,Sales Proposal and Commercial Review,Prospect,keep,train
+607,Deal Collaboration and Revenue Credit,Existing customer,keep,train
+608,Marketing Email and Subscription Eligibility,Internal teammate,keep,train
+609,Forecasting and Sales Reporting,Prospect,keep,train
+611,AI Credit Capacity and Usage,Existing customer,exclude_for_balance,train
+612,Sales Discovery and Evaluation,Existing customer,keep,validation
+614,Customer Rollout and Handoff,Prospect,keep,train
+616,Deal Plans and Progression,Prospect,exclude_for_balance,test
+618,Sales Proposal and Commercial Review,Existing customer,keep,train
+620,Sales Workspace and Lead Management,Prospect,keep,train
+621,Target Accounts and Buyer Signals,Prospect,keep,train
+622,Sales Documents and Messaging Assets,Prospect,keep,test
+623,Marketing Email and Subscription Eligibility,Existing customer,keep,train
+627,Lead and Deal Scoring,Prospect,exclude_for_balance,test
+629,Discovery Playbooks and Sales Coaching,Prospect,keep,train
+630,CRM Records and Data Model,Prospect,keep,train
+631,Inbound Lead Capture and Routing,Existing customer,keep,train
+632,Month-End Order Review,Existing customer,exclude_for_balance,train
+633,Sales Team Enablement,Prospect,keep,train
+634,Sales Proposal and Commercial Review,Prospect,keep,train
+635,"Seats, Plans, and Permissions",Existing customer,exclude_for_balance,train
+636,Technical Discovery,Existing customer,keep,train
+637,Account Expansion and Renewal,Existing customer,keep,validation
+638,Workflow Automation and Task Design,Prospect,keep,train
+639,Spreadsheet-to-CRM Migration,Internal teammate,keep,train
+640,Deal Pipeline and Stage Design,Internal teammate,keep,train
+643,Meeting Scheduling,Existing customer,exclude_for_balance,test
+644,Target Accounts and Buyer Signals,Prospect,exclude_for_balance,train
+645,Meeting Scheduling,Prospect,exclude_for_balance,test
+646,Deal Collaboration and Revenue Credit,Existing customer,keep,train
+647,Calling and Callback Setup,Prospect,exclude_for_balance,validation
+648,Sales Sequences and Follow-Up,Prospect,exclude_for_balance,train
+649,Technical Discovery,Existing customer,keep,train
+650,Security and Data Review,Prospect,exclude_for_balance,test
+651,Discovery Playbooks and Sales Coaching,Existing customer,keep,train
+652,Sales Team Enablement,Prospect,keep,train
+653,Quoting and Quote-to-Cash,Existing customer,exclude_for_balance,train
+655,Account Expansion and Renewal,Existing customer,exclude_for_balance,validation
+656,Sales Workspace and Lead Management,Prospect,keep,train
+657,Meeting Notes and Conversation Intelligence,Prospect,keep,train
+658,Calling and Callback Setup,Existing customer,keep,validation
+659,Month-End Order Review,Prospect,keep,train
+662,Target Accounts and Buyer Signals,Prospect,exclude_for_balance,train
+663,Inbound Lead Capture and Routing,Existing customer,keep,train
+664,Workflow Automation and Task Design,Internal teammate,keep,train
+665,Sales Sequences and Follow-Up,Internal teammate,keep,train
+666,Salesforce Coexistence and Integration,Existing customer,keep,train
+667,Forecasting and Sales Reporting,Internal teammate,keep,train
+668,Sales Proposal and Commercial Review,Internal teammate,keep,train
+669,Sales Team Enablement,Prospect,keep,train
+670,Sales Discovery and Evaluation,Existing customer,keep,validation
+671,Quoting and Quote-to-Cash,Existing customer,keep,train
+673,Target Accounts and Buyer Signals,Existing customer,keep,train
+674,Lead and Deal Scoring,Existing customer,exclude_for_balance,test
+675,"Seats, Plans, and Permissions",Prospect,keep,train
+676,Technical Discovery,Existing customer,exclude_for_balance,train
+679,Forecasting and Sales Reporting,Prospect,keep,train
+680,Meeting Notes and Conversation Intelligence,Internal teammate,keep,train
+681,Deal Collaboration and Revenue Credit,Internal teammate,keep,train
+682,Customer Rollout and Handoff,Existing customer,exclude_for_balance,train
+683,Meeting Notes and Conversation Intelligence,Existing customer,keep,train
+684,Meeting Scheduling,Prospect,exclude_for_balance,test
+686,"Seats, Plans, and Permissions",Prospect,exclude_for_balance,train
+687,Account Expansion and Renewal,Prospect,exclude_for_balance,validation
+688,Sales Outreach and Message Review,Prospect,keep,train
+689,Lead and Deal Scoring,Existing customer,keep,test
+690,Forecasting and Sales Reporting,Existing customer,exclude_for_balance,train
+691,Deal Plans and Progression,Prospect,exclude_for_balance,test
+692,"Seats, Plans, and Permissions",Existing customer,keep,train
+696,Target Accounts and Buyer Signals,Prospect,keep,train
+697,Meeting Notes and Conversation Intelligence,Prospect,keep,train
+698,Marketing Email and Subscription Eligibility,Existing customer,exclude_for_balance,train
+699,CRM Records and Data Model,Existing customer,keep,train
+700,Meeting Scheduling,Prospect,keep,test
+702,Inbound Lead Capture and Routing,Existing customer,keep,train
+703,Outbound Message Test,Existing customer,keep,train
+704,Account Expansion and Renewal,Existing customer,keep,validation
+705,Discovery Playbooks and Sales Coaching,Existing customer,keep,train
+706,"Seats, Plans, and Permissions",Existing customer,exclude_for_balance,train
+707,Discovery Playbooks and Sales Coaching,Prospect,keep,train
+708,Deal Collaboration and Revenue Credit,Existing customer,keep,train
+709,Marketing Email and Subscription Eligibility,Prospect,keep,train
+710,Spreadsheet-to-CRM Migration,Existing customer,exclude_for_balance,train
+711,Deal Pipeline and Stage Design,Existing customer,keep,train
+712,Quoting and Quote-to-Cash,Existing customer,exclude_for_balance,train
+713,AI Credit Capacity and Usage,Prospect,keep,train
+714,Salesforce Coexistence and Integration,Existing customer,keep,train
+715,Sales Documents and Messaging Assets,Prospect,exclude_for_balance,test
+716,Customer Rollout and Handoff,Prospect,keep,train
+718,Spreadsheet-to-CRM Migration,Existing customer,keep,train
+719,Account Expansion and Renewal,Existing customer,keep,validation
+721,Salesforce Coexistence and Integration,Prospect,exclude_for_balance,train
+722,AI Credit Capacity and Usage,Prospect,keep,train
+723,Forecasting and Sales Reporting,Prospect,keep,train
+725,Inbound Lead Capture and Routing,Prospect,keep,train
+726,Salesforce Coexistence and Integration,Prospect,keep,train
+727,Deal Pipeline and Stage Design,Existing customer,keep,train
+729,Customer Rollout and Handoff,Prospect,keep,train
+730,CRM Records and Data Model,Existing customer,keep,train
+731,Deal Plans and Progression,Existing customer,exclude_for_balance,test
+732,Sales Team Enablement,Existing customer,keep,train
+733,Account Expansion and Renewal,Prospect,keep,validation
+735,Inbound Lead Capture and Routing,Prospect,keep,train
+736,Deal Approvals and Controls,Prospect,keep,train
+737,Inbound Lead Capture and Routing,Prospect,exclude_for_balance,train
+738,Sales Documents and Messaging Assets,Existing customer,exclude_for_balance,test
+739,Inbound Lead Capture and Routing,Internal teammate,keep,train
+740,AI Prospecting and Draft Review,Existing customer,keep,test
+741,Spreadsheet-to-CRM Migration,Prospect,keep,train
+742,Deal Plans and Progression,Prospect,exclude_for_balance,test
+745,Customer Rollout and Handoff,Prospect,exclude_for_balance,train
+747,Account Expansion and Renewal,Prospect,exclude_for_balance,validation
+749,Marketing Email and Subscription Eligibility,Prospect,keep,train
+751,Security and Data Review,Prospect,keep,test
+752,Sales Discovery and Evaluation,Prospect,keep,validation
+753,"Seats, Plans, and Permissions",Existing customer,exclude_for_balance,train
+756,Quoting and Quote-to-Cash,Internal teammate,keep,train
+757,Inbound Lead Capture and Routing,Prospect,keep,train
+759,"Seats, Plans, and Permissions",Existing customer,keep,train
+760,Technical Discovery,Existing customer,keep,train
+761,Technical Discovery,Internal teammate,keep,train
+763,"Seats, Plans, and Permissions",Prospect,keep,train
+764,Workflow Automation and Task Design,Existing customer,exclude_for_balance,train
+765,Sales Outreach and Message Review,Prospect,keep,train
+766,Meeting Notes and Conversation Intelligence,Prospect,keep,train
+767,Month-End Order Review,Prospect,keep,train
+768,Forecasting and Sales Reporting,Prospect,keep,train
+769,Security and Data Review,Existing customer,exclude_for_balance,test
+772,Deal Collaboration and Revenue Credit,Prospect,keep,train
+773,Deal Pipeline and Stage Design,Prospect,keep,train
+774,AI Credit Capacity and Usage,Existing customer,keep,train
+775,Technical Discovery,Prospect,keep,train
+776,Deal Approvals and Controls,Existing customer,exclude_for_balance,train
+777,AI Credit Capacity and Usage,Existing customer,keep,train
+778,Workflow Automation and Task Design,Prospect,keep,train
+781,Sales Workspace and Lead Management,Prospect,exclude_for_balance,train
+783,Account Expansion and Renewal,Existing customer,keep,validation
+784,Spreadsheet-to-CRM Migration,Prospect,exclude_for_balance,train
+785,Sales Team Enablement,Prospect,keep,train
+789,Partner and Inbound Attribution,Internal teammate,keep,train
+790,Partner and Inbound Attribution,Prospect,keep,train
+793,Deal Plans and Progression,Prospect,exclude_for_balance,test
+794,AI Prospecting and Draft Review,Existing customer,exclude_for_balance,test
+795,Marketing Email and Subscription Eligibility,Existing customer,keep,train
+797,Partner and Inbound Attribution,Prospect,keep,train
+799,CRM Records and Data Model,Prospect,keep,train
+800,Inbound Lead Capture and Routing,Existing customer,exclude_for_balance,train
+801,Technical Discovery,Existing customer,exclude_for_balance,train
+802,Technical Discovery,Prospect,keep,train
+803,AI Prospecting and Draft Review,Existing customer,keep,test
+804,Lead and Deal Scoring,Prospect,keep,test
+805,Lead and Deal Scoring,Internal teammate,keep,test
+806,CRM Records and Data Model,Prospect,exclude_for_balance,train
+807,Deal Approvals and Controls,Existing customer,keep,train
+808,Target Accounts and Buyer Signals,Existing customer,exclude_for_balance,train
+809,Deal Collaboration and Revenue Credit,Prospect,keep,train
+811,Target Accounts and Buyer Signals,Existing customer,keep,train
+812,Marketing Email and Subscription Eligibility,Prospect,keep,train
+818,Security and Data Review,Prospect,exclude_for_balance,test
+820,Meeting Scheduling,Existing customer,keep,test
+821,Customer Rollout and Handoff,Existing customer,keep,train
+823,Sales Proposal and Commercial Review,Prospect,keep,train
+824,Sales Documents and Messaging Assets,Existing customer,exclude_for_balance,test
+825,Deal Plans and Progression,Prospect,exclude_for_balance,test
+826,Deal Pipeline and Stage Design,Prospect,keep,train
+827,Inbound Lead Capture and Routing,Existing customer,exclude_for_balance,train
+828,Sales Sequences and Follow-Up,Existing customer,keep,train
+829,Deal Plans and Progression,Existing customer,exclude_for_balance,test
+830,Discovery Playbooks and Sales Coaching,Prospect,exclude_for_balance,train
+831,Account Expansion and Renewal,Prospect,keep,validation
+832,Customer Rollout and Handoff,Existing customer,exclude_for_balance,train
+835,Account Expansion and Renewal,Internal teammate,keep,validation
+837,Inbound Lead Capture and Routing,Existing customer,keep,train
+838,Quoting and Quote-to-Cash,Existing customer,keep,train
+839,Salesforce Coexistence and Integration,Existing customer,exclude_for_balance,train
+842,Sales Documents and Messaging Assets,Existing customer,exclude_for_balance,test
+843,Sales Team Enablement,Prospect,keep,train
+844,Forecasting and Sales Reporting,Prospect,keep,train
+846,Deal Approvals and Controls,Existing customer,keep,train
+849,Sales Sequences and Follow-Up,Existing customer,keep,train
+850,Deal Approvals and Controls,Existing customer,exclude_for_balance,train
+851,Inbound Lead Capture and Routing,Prospect,exclude_for_balance,train
+855,AI Credit Capacity and Usage,Prospect,keep,train
+856,Sales Discovery and Evaluation,Prospect,keep,validation
+857,Deal Plans and Progression,Internal teammate,keep,test
+858,Sales Discovery and Evaluation,Prospect,exclude_for_balance,validation
+859,"Seats, Plans, and Permissions",Prospect,keep,train
+860,Calling and Callback Setup,Prospect,keep,validation
+861,Account Expansion and Renewal,Existing customer,exclude_for_balance,validation
+863,Sales Documents and Messaging Assets,Prospect,exclude_for_balance,test
+864,Month-End Order Review,Existing customer,keep,train
+865,Lead and Deal Scoring,Existing customer,keep,test
+866,Marketing Email and Subscription Eligibility,Existing customer,keep,train
+867,Sales Discovery and Evaluation,Existing customer,keep,validation
+869,Deal Pipeline and Stage Design,Prospect,keep,train
+870,Discovery Playbooks and Sales Coaching,Internal teammate,keep,train
+871,Calling and Callback Setup,Existing customer,keep,validation
+872,Security and Data Review,Existing customer,keep,test
+873,Deal Collaboration and Revenue Credit,Existing customer,exclude_for_balance,train
+874,AI Prospecting and Draft Review,Prospect,keep,test
+875,Meeting Notes and Conversation Intelligence,Prospect,keep,train
+877,Outbound Message Test,Existing customer,exclude_for_balance,train
+879,Sales Team Enablement,Prospect,keep,train
+882,Spreadsheet-to-CRM Migration,Existing customer,exclude_for_balance,train
+883,AI Prospecting and Draft Review,Existing customer,exclude_for_balance,test
+884,Discovery Playbooks and Sales Coaching,Existing customer,keep,train
+885,Salesforce Coexistence and Integration,Existing customer,keep,train
+886,Sales Proposal and Commercial Review,Prospect,keep,train
+887,Discovery Playbooks and Sales Coaching,Existing customer,keep,train
+888,AI Credit Capacity and Usage,Existing customer,keep,train
+889,Sales Workspace and Lead Management,Prospect,keep,train
+890,Sales Proposal and Commercial Review,Existing customer,exclude_for_balance,train
+891,Connected Inbox and Email Activity,Existing customer,exclude_for_balance,train
+892,Sales Team Enablement,Internal teammate,keep,train
+894,Account Expansion and Renewal,Internal teammate,keep,validation
+896,AI Prospecting and Draft Review,Prospect,keep,test
+897,Sales Discovery and Evaluation,Prospect,keep,validation
+898,Connected Inbox and Email Activity,Prospect,exclude_for_balance,train
+899,Sales Discovery and Evaluation,Prospect,exclude_for_balance,validation
+900,Lead and Deal Scoring,Prospect,exclude_for_balance,test
+901,Month-End Order Review,Existing customer,keep,train
+903,Technical Discovery,Existing customer,keep,train
+904,Deal Plans and Progression,Prospect,keep,test
+905,Sales Outreach and Message Review,Prospect,exclude_for_balance,train
+907,Sales Sequences and Follow-Up,Existing customer,keep,train
+908,Meeting Scheduling,Prospect,keep,test
+911,Calling and Callback Setup,Existing customer,exclude_for_balance,validation
+912,Connected Inbox and Email Activity,Existing customer,keep,train
+913,Workflow Automation and Task Design,Existing customer,keep,train
+914,Sales Workspace and Lead Management,Existing customer,exclude_for_balance,train
+917,AI Prospecting and Draft Review,Prospect,keep,test
+918,Customer Rollout and Handoff,Prospect,keep,train
+922,Marketing Email and Subscription Eligibility,Prospect,exclude_for_balance,train
+923,Customer Rollout and Handoff,Prospect,exclude_for_balance,train
+925,Technical Discovery,Prospect,exclude_for_balance,train
+927,Spreadsheet-to-CRM Migration,Existing customer,keep,train
+928,Meeting Scheduling,Existing customer,exclude_for_balance,test
+929,Partner and Inbound Attribution,Prospect,exclude_for_balance,train
+930,Month-End Order Review,Prospect,keep,train
+931,Deal Collaboration and Revenue Credit,Existing customer,keep,train
+932,Sales Discovery and Evaluation,Existing customer,exclude_for_balance,validation
+933,Sales Sequences and Follow-Up,Prospect,exclude_for_balance,train
+934,Account Expansion and Renewal,Existing customer,keep,validation
+935,Deal Pipeline and Stage Design,Prospect,keep,train
+936,Spreadsheet-to-CRM Migration,Existing customer,keep,train
+937,Deal Pipeline and Stage Design,Prospect,exclude_for_balance,train
+938,Workflow Automation and Task Design,Prospect,keep,train
+940,Calling and Callback Setup,Prospect,exclude_for_balance,validation
+941,Meeting Scheduling,Existing customer,exclude_for_balance,test
+942,Target Accounts and Buyer Signals,Prospect,keep,train
+943,"Seats, Plans, and Permissions",Existing customer,exclude_for_balance,train
+944,Meeting Scheduling,Existing customer,keep,test
+945,AI Credit Capacity and Usage,Prospect,exclude_for_balance,train
+947,Deal Plans and Progression,Existing customer,exclude_for_balance,test
+948,Deal Approvals and Controls,Existing customer,keep,train
+950,Deal Approvals and Controls,Prospect,exclude_for_balance,train
+955,Sales Documents and Messaging Assets,Prospect,exclude_for_balance,test
+956,Deal Pipeline and Stage Design,Existing customer,keep,train
+957,Salesforce Coexistence and Integration,Internal teammate,keep,train
+958,AI Credit Capacity and Usage,Internal teammate,keep,train
+959,Security and Data Review,Existing customer,exclude_for_balance,test
+960,Discovery Playbooks and Sales Coaching,Prospect,keep,train
+964,Partner and Inbound Attribution,Prospect,keep,train
+965,Salesforce Coexistence and Integration,Existing customer,exclude_for_balance,train
+966,Month-End Order Review,Prospect,exclude_for_balance,train
+968,AI Prospecting and Draft Review,Existing customer,exclude_for_balance,test
+969,Sales Workspace and Lead Management,Existing customer,keep,train
+970,Deal Approvals and Controls,Prospect,keep,train
+971,Customer Rollout and Handoff,Existing customer,exclude_for_balance,train
+972,Sales Proposal and Commercial Review,Existing customer,exclude_for_balance,train
+974,Discovery Playbooks and Sales Coaching,Internal teammate,keep,train
+977,Calling and Callback Setup,Prospect,keep,validation
+978,Sales Documents and Messaging Assets,Prospect,keep,test
+979,Sales Documents and Messaging Assets,Prospect,exclude_for_balance,test
+980,Inbound Lead Capture and Routing,Existing customer,exclude_for_balance,train
+981,Discovery Playbooks and Sales Coaching,Prospect,keep,train
+982,Spreadsheet-to-CRM Migration,Existing customer,exclude_for_balance,train
+983,AI Prospecting and Draft Review,Existing customer,exclude_for_balance,test
+984,Marketing Email and Subscription Eligibility,Existing customer,keep,train
+985,Sales Team Enablement,Prospect,keep,train
+987,AI Credit Capacity and Usage,Existing customer,exclude_for_balance,train
+988,Spreadsheet-to-CRM Migration,Existing customer,exclude_for_balance,train
+989,Account Expansion and Renewal,Existing customer,keep,validation
+990,Calling and Callback Setup,Existing customer,exclude_for_balance,validation
+991,Discovery Playbooks and Sales Coaching,Existing customer,exclude_for_balance,train
+992,Marketing Email and Subscription Eligibility,Existing customer,exclude_for_balance,train
+994,Quoting and Quote-to-Cash,Existing customer,keep,train
+995,Target Accounts and Buyer Signals,Internal teammate,keep,train
+997,Salesforce Coexistence and Integration,Existing customer,keep,train
+998,Workflow Automation and Task Design,Prospect,keep,train
+1000,Sales Documents and Messaging Assets,Internal teammate,keep,test
+1001,Security and Data Review,Prospect,exclude_for_balance,test
+1002,Sales Discovery and Evaluation,Prospect,exclude_for_balance,validation
+1003,Sales Sequences and Follow-Up,Existing customer,exclude_for_balance,train
+1004,Meeting Scheduling,Existing customer,exclude_for_balance,test
+1007,Discovery Playbooks and Sales Coaching,Existing customer,keep,train
+1008,Workflow Automation and Task Design,Existing customer,keep,train
+1010,Sales Proposal and Commercial Review,Prospect,keep,train
+1011,Lead and Deal Scoring,Prospect,exclude_for_balance,test
+1014,Calling and Callback Setup,Prospect,exclude_for_balance,validation
+1015,Spreadsheet-to-CRM Migration,Prospect,keep,train
+1016,Connected Inbox and Email Activity,Prospect,keep,train
+1017,Inbound Lead Capture and Routing,Existing customer,keep,train
+1020,Technical Discovery,Prospect,keep,train
+1021,CRM Records and Data Model,Existing customer,keep,train
+1022,Month-End Order Review,Existing customer,exclude_for_balance,train
+1025,Meeting Notes and Conversation Intelligence,Prospect,keep,train
+1026,Deal Pipeline and Stage Design,Prospect,keep,train
+1027,AI Credit Capacity and Usage,Existing customer,keep,train
+1028,Outbound Message Test,Existing customer,keep,train
+1030,Security and Data Review,Prospect,exclude_for_balance,test
+1032,Connected Inbox and Email Activity,Prospect,exclude_for_balance,train
+1033,Sales Sequences and Follow-Up,Existing customer,keep,train
+1034,Sales Workspace and Lead Management,Prospect,keep,train
+1035,Account Expansion and Renewal,Existing customer,keep,validation
+1036,Account Expansion and Renewal,Existing customer,keep,validation
+1038,Security and Data Review,Prospect,exclude_for_balance,test
+1040,CRM Records and Data Model,Existing customer,keep,train
+1041,Sales Proposal and Commercial Review,Existing customer,keep,train
+1042,"Seats, Plans, and Permissions",Existing customer,keep,train
+1043,Forecasting and Sales Reporting,Existing customer,exclude_for_balance,train
+1044,Customer Rollout and Handoff,Prospect,keep,train
+1045,Inbound Lead Capture and Routing,Internal teammate,keep,train
+1046,Partner and Inbound Attribution,Existing customer,exclude_for_balance,train
+1047,Target Accounts and Buyer Signals,Prospect,keep,train
+1049,Sales Team Enablement,Prospect,exclude_for_balance,train
+1051,Inbound Lead Capture and Routing,Prospect,exclude_for_balance,train
+1052,Marketing Email and Subscription Eligibility,Prospect,keep,train
+1055,Deal Plans and Progression,Prospect,keep,test
+1056,AI Credit Capacity and Usage,Internal teammate,keep,train
+1057,CRM Records and Data Model,Prospect,keep,train
+1058,Marketing Email and Subscription Eligibility,Prospect,keep,train
+1059,Quoting and Quote-to-Cash,Prospect,exclude_for_balance,train
+1060,Sales Documents and Messaging Assets,Prospect,exclude_for_balance,test
+1061,Sales Discovery and Evaluation,Existing customer,keep,validation
+1065,Sales Discovery and Evaluation,Prospect,keep,validation
+1067,Sales Proposal and Commercial Review,Existing customer,keep,train
+1068,Lead and Deal Scoring,Existing customer,exclude_for_balance,test
+1069,Outbound Message Test,Prospect,keep,train
+1070,Partner and Inbound Attribution,Prospect,exclude_for_balance,train
+1071,Sales Sequences and Follow-Up,Existing customer,exclude_for_balance,train
+1072,Deal Pipeline and Stage Design,Existing customer,exclude_for_balance,train
+1074,Outbound Message Test,Existing customer,exclude_for_balance,train
+1075,Marketing Email and Subscription Eligibility,Existing customer,keep,train
+1076,Outbound Message Test,Existing customer,exclude_for_balance,train
+1077,Meeting Scheduling,Prospect,keep,test
+1078,"Seats, Plans, and Permissions",Existing customer,keep,train
+1079,Deal Plans and Progression,Prospect,keep,test
+1080,Meeting Scheduling,Prospect,keep,test
+1081,Sales Outreach and Message Review,Prospect,keep,train
+1082,Salesforce Coexistence and Integration,Prospect,exclude_for_balance,train
+1084,Outbound Message Test,Prospect,exclude_for_balance,train
+1085,Sales Sequences and Follow-Up,Prospect,exclude_for_balance,train
+1087,Outbound Message Test,Existing customer,keep,train
+1088,Sales Workspace and Lead Management,Existing customer,keep,train
+1091,"Seats, Plans, and Permissions",Existing customer,exclude_for_balance,train
+1093,Lead and Deal Scoring,Prospect,keep,test
+1095,Deal Collaboration and Revenue Credit,Prospect,exclude_for_balance,train
+1096,Meeting Notes and Conversation Intelligence,Existing customer,keep,train
+1098,Forecasting and Sales Reporting,Prospect,keep,train
+1099,Sales Discovery and Evaluation,Prospect,exclude_for_balance,validation
+1100,Quoting and Quote-to-Cash,Existing customer,keep,train
+1101,Deal Collaboration and Revenue Credit,Existing customer,exclude_for_balance,train
+1102,Technical Discovery,Internal teammate,keep,train
+1103,Discovery Playbooks and Sales Coaching,Prospect,keep,train
+1104,Technical Discovery,Prospect,keep,train
+1105,Month-End Order Review,Prospect,keep,train
+1106,Connected Inbox and Email Activity,Existing customer,keep,train
+1107,Outbound Message Test,Prospect,keep,train
+1108,Technical Discovery,Existing customer,keep,train
+1110,Sales Sequences and Follow-Up,Prospect,keep,train
+1113,Month-End Order Review,Internal teammate,keep,train
+1114,Month-End Order Review,Existing customer,keep,train
+1115,Quoting and Quote-to-Cash,Prospect,keep,train
+1116,Month-End Order Review,Prospect,keep,train
+1119,Spreadsheet-to-CRM Migration,Prospect,keep,train
+1120,Quoting and Quote-to-Cash,Existing customer,exclude_for_balance,train
+1122,Deal Pipeline and Stage Design,Existing customer,keep,train
+1123,Meeting Notes and Conversation Intelligence,Existing customer,keep,train
+1124,Sales Proposal and Commercial Review,Existing customer,keep,train
+1125,Sales Team Enablement,Prospect,exclude_for_balance,train
+1127,Workflow Automation and Task Design,Existing customer,keep,train
+1128,Security and Data Review,Existing customer,keep,test
+1129,Deal Plans and Progression,Prospect,exclude_for_balance,test
+1130,Lead and Deal Scoring,Existing customer,exclude_for_balance,test
+1131,Meeting Notes and Conversation Intelligence,Prospect,keep,train
+1132,"Seats, Plans, and Permissions",Prospect,keep,train
+1133,AI Credit Capacity and Usage,Prospect,keep,train
+1134,Marketing Email and Subscription Eligibility,Existing customer,exclude_for_balance,train
+1136,AI Credit Capacity and Usage,Existing customer,keep,train
+1137,Meeting Notes and Conversation Intelligence,Prospect,exclude_for_balance,train
+1140,Deal Approvals and Controls,Prospect,keep,train
+1141,Salesforce Coexistence and Integration,Prospect,keep,train
+1144,Month-End Order Review,Prospect,exclude_for_balance,train
+1147,Lead and Deal Scoring,Prospect,keep,test
+1148,Calling and Callback Setup,Existing customer,keep,validation
+1149,Workflow Automation and Task Design,Prospect,exclude_for_balance,train
+1150,Inbound Lead Capture and Routing,Prospect,exclude_for_balance,train
+1151,Meeting Scheduling,Prospect,exclude_for_balance,test
+1152,Target Accounts and Buyer Signals,Existing customer,exclude_for_balance,train
+1153,AI Prospecting and Draft Review,Prospect,keep,test
+1154,"Seats, Plans, and Permissions",Internal teammate,keep,train
+1156,Connected Inbox and Email Activity,Prospect,exclude_for_balance,train
+1157,Customer Rollout and Handoff,Prospect,keep,train
+1159,Sales Workspace and Lead Management,Prospect,keep,train
+1160,Calling and Callback Setup,Prospect,exclude_for_balance,validation
+1161,Spreadsheet-to-CRM Migration,Prospect,keep,train
+1162,Marketing Email and Subscription Eligibility,Existing customer,keep,train
+1164,Sales Workspace and Lead Management,Internal teammate,keep,train
+1165,Target Accounts and Buyer Signals,Prospect,keep,train
+1166,Workflow Automation and Task Design,Prospect,keep,train
+1168,Meeting Notes and Conversation Intelligence,Existing customer,exclude_for_balance,train
+1169,Partner and Inbound Attribution,Existing customer,keep,train
+1171,Forecasting and Sales Reporting,Prospect,exclude_for_balance,train
+1172,Sales Outreach and Message Review,Prospect,keep,train
+1173,Salesforce Coexistence and Integration,Existing customer,keep,train
+1174,Sales Proposal and Commercial Review,Prospect,keep,train
+1175,Deal Pipeline and Stage Design,Existing customer,exclude_for_balance,train
+1176,Spreadsheet-to-CRM Migration,Prospect,keep,train
+1177,Workflow Automation and Task Design,Existing customer,keep,train
+1178,Sales Team Enablement,Existing customer,keep,train
+1180,Meeting Scheduling,Prospect,keep,test
+1181,Deal Collaboration and Revenue Credit,Prospect,keep,train
+1183,Quoting and Quote-to-Cash,Prospect,keep,train
+1184,Connected Inbox and Email Activity,Existing customer,keep,train
+1186,Inbound Lead Capture and Routing,Existing customer,exclude_for_balance,train
+1187,Technical Discovery,Prospect,exclude_for_balance,train
+1188,Customer Rollout and Handoff,Existing customer,keep,train
+1189,Sales Sequences and Follow-Up,Prospect,keep,train
+1193,Deal Approvals and Controls,Existing customer,keep,train
+1194,Spreadsheet-to-CRM Migration,Prospect,keep,train
+1195,AI Prospecting and Draft Review,Prospect,exclude_for_balance,test
+1196,Account Expansion and Renewal,Existing customer,exclude_for_balance,validation
+1198,Security and Data Review,Prospect,keep,test
+1199,AI Credit Capacity and Usage,Prospect,keep,train
+1201,Sales Workspace and Lead Management,Prospect,keep,train
+1202,Lead and Deal Scoring,Prospect,keep,test
+1205,Sales Discovery and Evaluation,Prospect,keep,validation
+1206,Technical Discovery,Prospect,exclude_for_balance,train
+1207,Meeting Notes and Conversation Intelligence,Existing customer,keep,train
+1208,Sales Sequences and Follow-Up,Existing customer,keep,train
+1209,Sales Proposal and Commercial Review,Prospect,keep,train
+1210,Sales Outreach and Message Review,Existing customer,keep,train
+1211,Sales Proposal and Commercial Review,Prospect,exclude_for_balance,train
+1212,Forecasting and Sales Reporting,Existing customer,exclude_for_balance,train
+1214,Deal Collaboration and Revenue Credit,Existing customer,exclude_for_balance,train
+1215,Partner and Inbound Attribution,Existing customer,keep,train
+1216,Meeting Scheduling,Existing customer,exclude_for_balance,test
+1217,Sales Discovery and Evaluation,Prospect,exclude_for_balance,validation
+1218,Sales Team Enablement,Existing customer,keep,train
+1219,Account Expansion and Renewal,Existing customer,keep,validation
+1220,Customer Rollout and Handoff,Existing customer,exclude_for_balance,train
+1223,Discovery Playbooks and Sales Coaching,Existing customer,keep,train
+1225,Deal Pipeline and Stage Design,Prospect,keep,train
+1226,Lead and Deal Scoring,Existing customer,exclude_for_balance,test
+1227,Discovery Playbooks and Sales Coaching,Existing customer,exclude_for_balance,train
+1228,Spreadsheet-to-CRM Migration,Existing customer,keep,train
+1230,Sales Sequences and Follow-Up,Prospect,keep,train
+1232,Account Expansion and Renewal,Prospect,keep,validation
+1234,Outbound Message Test,Prospect,keep,train
+1237,Calling and Callback Setup,Existing customer,exclude_for_balance,validation
+1238,Account Expansion and Renewal,Existing customer,exclude_for_balance,validation
+1239,Marketing Email and Subscription Eligibility,Existing customer,exclude_for_balance,train
+1240,CRM Records and Data Model,Prospect,exclude_for_balance,train
+1241,Account Expansion and Renewal,Existing customer,exclude_for_balance,validation
+1242,Connected Inbox and Email Activity,Existing customer,exclude_for_balance,train
+1243,Workflow Automation and Task Design,Prospect,keep,train
+1244,Account Expansion and Renewal,Existing customer,keep,validation
+1245,Quoting and Quote-to-Cash,Prospect,keep,train
+1247,Account Expansion and Renewal,Prospect,exclude_for_balance,validation
+1248,Sales Workspace and Lead Management,Internal teammate,keep,train
+1249,Forecasting and Sales Reporting,Internal teammate,keep,train
+1250,Outbound Message Test,Existing customer,keep,train
+1251,Security and Data Review,Prospect,keep,test
+1252,Forecasting and Sales Reporting,Existing customer,keep,train
+1253,Sales Workspace and Lead Management,Prospect,exclude_for_balance,train
+1254,Meeting Notes and Conversation Intelligence,Prospect,keep,train
+1255,Discovery Playbooks and Sales Coaching,Prospect,keep,train
+1257,Technical Discovery,Prospect,keep,train
+1258,Partner and Inbound Attribution,Prospect,exclude_for_balance,train
+1259,Partner and Inbound Attribution,Existing customer,keep,train
+1260,Target Accounts and Buyer Signals,Existing customer,keep,train
+1261,AI Credit Capacity and Usage,Prospect,keep,train
+1262,Deal Collaboration and Revenue Credit,Prospect,keep,train
+1263,Sales Outreach and Message Review,Existing customer,exclude_for_balance,train
+1264,Calling and Callback Setup,Existing customer,exclude_for_balance,validation
+1266,Lead and Deal Scoring,Prospect,exclude_for_balance,test
+1267,Target Accounts and Buyer Signals,Existing customer,keep,train
+1268,Calling and Callback Setup,Prospect,exclude_for_balance,validation
+1269,Sales Outreach and Message Review,Internal teammate,keep,train
+1270,Workflow Automation and Task Design,Existing customer,exclude_for_balance,train
+1271,AI Prospecting and Draft Review,Prospect,exclude_for_balance,test
+1272,Deal Pipeline and Stage Design,Prospect,exclude_for_balance,train
+1274,Connected Inbox and Email Activity,Prospect,keep,train
+1276,Sales Sequences and Follow-Up,Existing customer,keep,train
+1277,CRM Records and Data Model,Existing customer,exclude_for_balance,train
+1279,Account Expansion and Renewal,Existing customer,exclude_for_balance,validation
+1280,"Seats, Plans, and Permissions",Existing customer,keep,train
+1281,Connected Inbox and Email Activity,Prospect,keep,train
+1283,Sales Team Enablement,Existing customer,exclude_for_balance,train
+1284,Workflow Automation and Task Design,Prospect,keep,train
+1285,Sales Sequences and Follow-Up,Existing customer,exclude_for_balance,train
+1286,Deal Approvals and Controls,Prospect,keep,train
+1287,Quoting and Quote-to-Cash,Prospect,keep,train
+1288,Target Accounts and Buyer Signals,Prospect,keep,train
+1289,Security and Data Review,Prospect,keep,test
+1290,Sales Outreach and Message Review,Prospect,exclude_for_balance,train
+1291,Deal Pipeline and Stage Design,Existing customer,exclude_for_balance,train
+1295,Month-End Order Review,Existing customer,keep,train
+1296,Outbound Message Test,Prospect,exclude_for_balance,train
+1298,Inbound Lead Capture and Routing,Existing customer,keep,train
+1299,Inbound Lead Capture and Routing,Prospect,keep,train
+1302,Deal Pipeline and Stage Design,Prospect,keep,train
+1303,Workflow Automation and Task Design,Existing customer,keep,train
+1305,Partner and Inbound Attribution,Existing customer,keep,train
+1306,Sales Documents and Messaging Assets,Existing customer,exclude_for_balance,test
+1307,"Seats, Plans, and Permissions",Internal teammate,keep,train
+1308,Deal Collaboration and Revenue Credit,Existing customer,keep,train
+1309,Technical Discovery,Prospect,keep,train
+1310,Discovery Playbooks and Sales Coaching,Prospect,keep,train
+1311,Target Accounts and Buyer Signals,Prospect,keep,train
+1312,Outbound Message Test,Prospect,keep,train
+1313,Deal Approvals and Controls,Prospect,keep,train
+1314,Spreadsheet-to-CRM Migration,Existing customer,keep,train
+1316,Deal Plans and Progression,Prospect,exclude_for_balance,test
+1319,Quoting and Quote-to-Cash,Prospect,keep,train
+1320,Meeting Scheduling,Prospect,exclude_for_balance,test
+1321,Deal Pipeline and Stage Design,Existing customer,exclude_for_balance,train
+1322,Sales Proposal and Commercial Review,Existing customer,keep,train
+1323,Meeting Scheduling,Prospect,keep,test
+1324,Deal Plans and Progression,Prospect,exclude_for_balance,test
+1326,Sales Discovery and Evaluation,Prospect,keep,validation
+1327,CRM Records and Data Model,Existing customer,exclude_for_balance,train
+1330,Partner and Inbound Attribution,Existing customer,exclude_for_balance,train
+1331,Connected Inbox and Email Activity,Existing customer,keep,train
+1333,Technical Discovery,Existing customer,keep,train
+1335,Sales Sequences and Follow-Up,Internal teammate,keep,train
+1336,AI Prospecting and Draft Review,Prospect,keep,test
+1337,Connected Inbox and Email Activity,Prospect,keep,train
+1338,Meeting Notes and Conversation Intelligence,Existing customer,keep,train
+1339,Customer Rollout and Handoff,Prospect,exclude_for_balance,train
+1340,Deal Plans and Progression,Existing customer,keep,test
+1341,Sales Documents and Messaging Assets,Existing customer,keep,test
+1343,Sales Documents and Messaging Assets,Prospect,keep,test
+1345,Target Accounts and Buyer Signals,Prospect,exclude_for_balance,train
+1347,Connected Inbox and Email Activity,Existing customer,keep,train
+1349,Technical Discovery,Existing customer,exclude_for_balance,train
+1350,Deal Approvals and Controls,Prospect,exclude_for_balance,train
+1351,Discovery Playbooks and Sales Coaching,Existing customer,exclude_for_balance,train
+1353,Salesforce Coexistence and Integration,Prospect,keep,train
+1354,"Seats, Plans, and Permissions",Prospect,keep,train
+1355,Partner and Inbound Attribution,Existing customer,keep,train
+1356,Partner and Inbound Attribution,Prospect,keep,train
+1357,Salesforce Coexistence and Integration,Prospect,exclude_for_balance,train
+1358,Sales Documents and Messaging Assets,Existing customer,exclude_for_balance,test
+1359,Deal Plans and Progression,Prospect,keep,test
+1360,Meeting Notes and Conversation Intelligence,Existing customer,keep,train
+1361,Account Expansion and Renewal,Prospect,exclude_for_balance,validation
+1363,Deal Approvals and Controls,Internal teammate,keep,train
+1364,Partner and Inbound Attribution,Existing customer,keep,train
+1366,Sales Discovery and Evaluation,Existing customer,keep,validation
+1368,Sales Proposal and Commercial Review,Prospect,keep,train
+1370,Calling and Callback Setup,Prospect,keep,validation
+1371,Marketing Email and Subscription Eligibility,Internal teammate,keep,train
+1373,Technical Discovery,Existing customer,keep,train
+1375,Forecasting and Sales Reporting,Prospect,keep,train
+1377,Sales Outreach and Message Review,Prospect,keep,train
+1379,Technical Discovery,Prospect,exclude_for_balance,train
+1380,Sales Workspace and Lead Management,Existing customer,keep,train
+1382,Meeting Notes and Conversation Intelligence,Existing customer,keep,train
+1383,Security and Data Review,Existing customer,exclude_for_balance,test
+1384,Sales Discovery and Evaluation,Existing customer,keep,validation
+1385,Meeting Scheduling,Existing customer,keep,test
+1386,Meeting Scheduling,Internal teammate,keep,test
+1388,Connected Inbox and Email Activity,Prospect,keep,train
+1389,CRM Records and Data Model,Prospect,keep,train
+1391,Partner and Inbound Attribution,Existing customer,exclude_for_balance,train
+1392,Account Expansion and Renewal,Existing customer,exclude_for_balance,validation
+1393,Sales Discovery and Evaluation,Prospect,exclude_for_balance,validation
+1394,Meeting Scheduling,Existing customer,keep,test
+1395,Calling and Callback Setup,Existing customer,exclude_for_balance,validation
+1396,Connected Inbox and Email Activity,Prospect,keep,train
+1397,"Seats, Plans, and Permissions",Internal teammate,keep,train
+1398,Sales Team Enablement,Existing customer,keep,train
+1399,Workflow Automation and Task Design,Prospect,exclude_for_balance,train
+1400,Quoting and Quote-to-Cash,Prospect,exclude_for_balance,train
+1401,Calling and Callback Setup,Existing customer,keep,validation
+1404,Marketing Email and Subscription Eligibility,Prospect,keep,train
+1405,Partner and Inbound Attribution,Prospect,keep,train
+1407,Meeting Notes and Conversation Intelligence,Existing customer,exclude_for_balance,train
+1408,Outbound Message Test,Internal teammate,keep,train
+1409,AI Credit Capacity and Usage,Existing customer,exclude_for_balance,train
+1410,Sales Sequences and Follow-Up,Prospect,keep,train
+1411,Lead and Deal Scoring,Existing customer,exclude_for_balance,test
+1412,Deal Plans and Progression,Existing customer,exclude_for_balance,test
+1413,Marketing Email and Subscription Eligibility,Existing customer,keep,train
+1415,Quoting and Quote-to-Cash,Existing customer,exclude_for_balance,train
+1416,Discovery Playbooks and Sales Coaching,Prospect,keep,train
+1417,Spreadsheet-to-CRM Migration,Prospect,keep,train
+1418,Security and Data Review,Existing customer,exclude_for_balance,test
+1419,Sales Documents and Messaging Assets,Prospect,keep,test
+1420,AI Credit Capacity and Usage,Existing customer,exclude_for_balance,train
+1421,Salesforce Coexistence and Integration,Prospect,keep,train
+1422,CRM Records and Data Model,Prospect,keep,train

@@ -1,5 +1,7 @@
 # Email deduplication in three passes
 
+These results belong to the original 740-pair input. See the [separate 1,500-pair synthetic run](../synthetic-replay/steps.md) for the article scenario.
+
 Each training example pairs an incoming email with its reply. Two exchanges can cover the same topic and still teach the model different answers.
 
 ```mermaid

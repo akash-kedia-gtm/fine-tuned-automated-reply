@@ -1,0 +1,12 @@
+audience	stage	incoming	reply
+Prospect	First response	Before we take {topic} any further at {company}, what would you need to look at?	A redacted copy of {evidence} would let us see whether {passes}. That's where I'd start.
+Prospect	Pilot design	Could we try {topic} on a small scale first? We don't have time for a full rollout.	Before asking the whole team to join, I'd {test} with {owner}. Take the result back if {passes}.
+Prospect	Objection handling	What would be a good reason to revisit {topic}? Our current process has served us for a while.	Look at {evidence} for a recent case first. I'd keep things as they are if {passes} already.
+Prospect	Demo planning	Can we spend the {topic} demo working through a real example? I can invite {owner}.	Bring a redacted copy of {evidence}. We can use the session to {test}.
+Prospect	Deferred interest	Can we pick up {topic} later? Another project needs the team and {owner} is tied up.	That's fine, we can wait. When it comes back up, we can start with {evidence}.
+Existing customer	Troubleshooting	Any idea where to look first? Something looks off with {topic} at {company}.	Get {evidence} for the most recent occurrence. I'd ask {owner} to check whether {passes} there.
+Existing customer	Rollout	Another team would like to join the {topic} pilot. What should we verify before adding them?	I'd {test} with a member of that team first. Check that {passes} for them before widening the rollout.
+Existing customer	Training	How would you teach a new colleague about {topic}? I'd like to give them a practical exercise.	Watch them {test}. Then ask them how they verified that {passes}.
+Existing customer	Follow-up	Which example would help you look into {topic}? I haven't sent one yet.	Start with {evidence} from one case. Could you include what {owner} expected to see?
+Internal teammate	Commercial review	Can I offer {company} an end-of-week deadline for {topic} in my update?	Let's leave the deadline open. Before giving them a date I'd {test} with {owner}.
+Internal teammate	Deal handoff	What do you need me to get from {company} first? I'm picking up the thread on {topic}.	Request {evidence} from an example they can share. Use it to check whether {passes}.

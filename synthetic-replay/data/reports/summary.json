@@ -1,0 +1,118 @@
+{
+  "balance": {
+    "Existing customer": {
+      "before": 512,
+      "kept": 300,
+      "percent": 40.5,
+      "removed": 212
+    },
+    "Internal teammate": {
+      "before": 78,
+      "kept": 78,
+      "percent": 10.5,
+      "removed": 0
+    },
+    "Prospect": {
+      "before": 540,
+      "kept": 362,
+      "percent": 48.9,
+      "removed": 178
+    }
+  },
+  "cleaning": {
+    "checked": 1500,
+    "decisions": {
+      "EDIT": 115,
+      "KEEP": 115
+    },
+    "html_converted": 48,
+    "json_repaired": 656,
+    "name_mentions": 568,
+    "name_rows": 314,
+    "queued": 230,
+    "quote_removed": 143,
+    "signature_removed": 149
+  },
+  "dataset": "controlled synthetic replay v1",
+  "deduplication": {
+    "after_exact": 1368,
+    "after_fuzzy": 1210,
+    "after_meaning": 1130,
+    "cosine_threshold": 0.45,
+    "fuzzy_candidates": 469,
+    "fuzzy_threshold": 85,
+    "meaning_candidates": 31128,
+    "scored_pairs": 935028
+  },
+  "embedding_model": {
+    "id": "minishlab/blink-multilingual-64M-int8",
+    "revision": "6221f95907a4522e78e9e7663ec65bf86edcffa7",
+    "sha256": {
+      "config.json": "829feadfefd9a20c0b23995cbc0d946b49c9b52f055580576d9f305facc55280",
+      "model.safetensors": "728507cfe6788644c6186c18d883c3804468cd14fa317d938a596c12b34df88d",
+      "tokenizer.json": "ef35c27d219591f17dede1e0c14f4c5b9ccf5240faad4b1bb24bcbf51470b97d"
+    }
+  },
+  "fixture_verification": "Matched each injected cleaning defect and duplicate to its actual disposition.",
+  "funnel": {
+    "balanced": 740,
+    "exact": 1368,
+    "fuzzy": 1210,
+    "meaning": 1130,
+    "raw": 1500
+  },
+  "training_performed": false,
+  "verification": {
+    "cross_split_fuzzy_candidates": 0,
+    "cross_split_meaning_at_090": 0,
+    "cross_split_meaning_candidates": 915,
+    "cross_split_pairs": 93092,
+    "duplicate_exchanges": 0,
+    "highest_cross_split_lower_cosine": 0.6414,
+    "sample_pending": 38,
+    "shared_campaigns": 0,
+    "shared_situation_families": 0,
+    "splits": {
+      "test": {
+        "audiences": {
+          "Existing customer": 30,
+          "Internal teammate": 8,
+          "Prospect": 36
+        },
+        "campaigns": 6,
+        "pairs": 74
+      },
+      "train": {
+        "audiences": {
+          "Existing customer": 240,
+          "Internal teammate": 62,
+          "Prospect": 290
+        },
+        "campaigns": 27,
+        "pairs": 592
+      },
+      "validation": {
+        "audiences": {
+          "Existing customer": 30,
+          "Internal teammate": 8,
+          "Prospect": 36
+        },
+        "campaigns": 3,
+        "pairs": 74
+      }
+    }
+  },
+  "versions": {
+    "RapidFuzz": "3.14.7",
+    "beautifulsoup4": "4.15.0",
+    "en-core-web-sm": "3.8.0",
+    "model2vec": "0.11.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "presidio-analyzer": "2.2.366",
+    "presidio-anonymizer": "2.2.366",
+    "semhash": "0.6.0",
+    "spacy": "3.8.21",
+    "vicinity": "0.4.6"
+  }
+}

@@ -1,5 +1,7 @@
 # Final check in four steps
 
+This page covers the original experiment. The [new synthetic run](../synthetic-replay/steps.md) has its own outputs and review sample.
+
 | Step | Tool | What it does |
 | --- | --- | --- |
 | 1 · Verify each exchange | Python JSON and SHA-256 | Check the original system prompt, roles, nonempty fields, and saved input schema. Match every line to the deduplicated candidate and its assigned campaign split. An optional reference folder enables a byte-for-byte check of the three files. |

@@ -1,5 +1,7 @@
 # Split by campaign, balance by audience
 
+This audience breakdown is for the original 740-pair input. The [synthetic run](../synthetic-replay/steps.md) reuses this campaign plan with a different dataset and audience mix.
+
 Each of the 36 campaigns belongs to one set. All four audience labels appear in training, validation, and test.
 
 | Set | Purpose | Campaigns | Emails | Existing customers | Other customer contacts | Teammates | Prospects |

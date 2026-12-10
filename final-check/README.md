@@ -1,5 +1,7 @@
 # Final check before training
 
+The approval below belongs to the original experiment. The separate [synthetic dataset review](../synthetic-replay/data/reports/human-review.csv) is pending.
+
 All **740 email exchanges** passed the system prompt, message order, and input schema checks. **Akash confirmed approval of all 38 sampled exchanges on 10 December 2026** (30 training, 4 validation, and 4 test). The random sample was drawn before filtering on flags, so it includes flagged and unflagged examples.
 
 | Split | Checked | Number or unit flag | Relative time flag | Length flag | Human sample |

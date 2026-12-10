@@ -1,5 +1,7 @@
 # Email cleaning in five steps
 
+This page describes the original cleaning design. The new synthetic run has its own [steps, code and measured results](../synthetic-replay/steps.md).
+
 Start with a private JSONL file containing one incoming email and its actual reply per line. Copy the [rules template](cleaning_rules.example.json) to `cleaning_rules.json`. Set the exact system prompt, names to retain, and any confidential terms.
 
 ```mermaid
