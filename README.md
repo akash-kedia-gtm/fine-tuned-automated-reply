@@ -2,7 +2,13 @@
 
 When a prospect replies to an outbound campaign, the right next step could be a direct answer, a follow-up question or simply leaving the conversation there. I’m building a Qwen3.5-4B prototype to draft that reply in my style, using the incoming email and the facts available at the time.
 
-**Current milestone — dataset prepared.** The public dataset is a reproducible simulation made from fictional sales conversations. We generated 1,500 incoming-email/reply pairs and ran the cleaning, duplicate checks and audience sampling to produce 740 pairs. The source deliberately includes known defects and duplicate variants so anyone can check what the pipeline catches. The counts describe this simulation. Model training and evaluation are next.
+**Current milestone — first model trained and exported.** The public dataset is a reproducible simulation made from fictional sales conversations. We generated 1,500 incoming-email/reply pairs and ran the cleaning, duplicate checks and audience sampling to produce 740 pairs. The source deliberately includes known defects and duplicate variants so anyone can check what the pipeline catches. The counts describe this simulation.
+
+## Trained model
+
+I fine-tuned Qwen3.5-4B with LoRA in Unsloth on a JarvisLabs NVIDIA A30. For text replies on a Mac, the file to download is `Qwen3.5-4B.Q4_K_M.gguf` (2.82 GB). The model repository is private and requires read access.
+
+[Model on Hugging Face](https://huggingface.co/akashkedia/akash-auto-reply) · [Files for this export](https://huggingface.co/akashkedia/akash-auto-reply/tree/4a8060f4d850ed518551841cef5f57064815a8ba) · [Fine-tuning steps](fine-tuning/steps.md)
 
 ## What happened to the 1,500 pairs?
 
@@ -33,7 +39,7 @@ The **38-example human review sample is pending**. All 36 campaigns and all audi
 
 [Open the 38-example sample](synthetic-replay/data/reports/human-review.csv) · [Inspect the cross-split matches](synthetic-replay/data/reports/cross-split-review.csv)
 
-The plan is to choose LoRA or QLoRA for the available hardware, fine-tune with Unsloth, compare runs on validation and evaluate the selected model on the held-out test set. The repository currently contains data preparation and checks. It contains no trained adapter or model performance scores.
+Next I’ll compare the original Qwen model and the fine-tuned model on the same validation emails, then evaluate the selected model on the held-out test set.
 
 ## Earlier 740-pair experiment
 
